@@ -1,5 +1,5 @@
 {
-  "dateLabel": "28 11 2026",
+  "dateLabel": "29 11 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
@@ -7,25 +7,31 @@
     "price": 628.96,
     "change": 39.14,
     "changePercent": 6.6359,
-    "fetchedAt": "2026-11-28T18:34:52.195917+00:00"
+    "fetchedAt": "2026-11-29T18:56:19.960971+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-      "sourceUrl": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+      "sourceUrl": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-      "sourceUrl": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
+      "title": "Voting underway in Spain\u2019s election that could pull Madrid closer to Trump\u2019s Washington",
+      "sourceUrl": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
-      "sourceUrl": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+      "title": "Netflix's gaming strategy is maturing. Will it pay off?",
+      "sourceUrl": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+      "sourceName": "cnbc.com"
+    },
+    {
+      "category": "business",
+      "title": "K-beauty\u2019s global boom draws investors \u2014 but can the growth last?",
+      "sourceUrl": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
       "sourceName": "cnbc.com"
     },
     {
@@ -35,40 +41,40 @@
       "sourceName": "cnbc.com"
     },
     {
-      "category": "business",
-      "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
-      "sourceUrl": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
-      "sourceName": "cnbc.com"
-    },
-    {
       "category": "tech",
-      "title": "You can save $20 on Nimble\u2019s splittable 10,000mAh power bank right now",
-      "sourceUrl": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "sourceUrl": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
-      "sourceUrl": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+      "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
+      "sourceUrl": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Here\u2019s what other Verge readers bought during Black Friday",
-      "sourceUrl": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
+      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
+      "sourceUrl": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
-      "sourceUrl": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+      "title": "How GoPro built a better action camera at the exact right time",
+      "sourceUrl": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Almost every great Black Friday deal is still happening this weekend",
-      "sourceUrl": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
+      "sourceUrl": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
       "sourceName": "theverge.com"
+    },
+    {
+      "category": "nyc",
+      "title": "Flushing burial ground once paved over by Robert Moses to receive major funding for update",
+      "sourceUrl": "https://gothamist.com/news/flushing-burial-ground-once-paved-over-by-robert-moses-to-receive-major-funding-for-update",
+      "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
@@ -95,39 +101,33 @@
       "sourceName": "gothamist.com"
     },
     {
-      "category": "nyc",
-      "title": "Lenape tribe says NFL owner's NJ development plan would destroy sacred artifacts",
-      "sourceUrl": "https://gothamist.com/news/lenape-tribe-says-nfl-owners-nj-development-plan-would-destroy-sacred-artifacts",
-      "sourceName": "gothamist.com"
-    },
-    {
       "category": "celebrity",
-      "title": "Widow's Bay Season 2 Changes Revealed After Shocking Onscreen Deaths",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/widows-bay-season-2-changes-revealed-after-shocking-deaths/",
+      "title": "Who Did [Spoiler] Kill on 'Hunting Wives'? Cast Weighs In Before Season 3",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/hunting-wives-cast-guesses-who-margo-killed-before-season-3/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "17 Slimming, Effortlessly Cool Wrap Cardigans to Upgrade Your Closet",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/flattering-wrap-cardigans-closet-upgrade/",
+      "title": "Which 'Mormon Wives: OC' Stars Are \u2014 And Aren't \u2014 Returning for Season 2?",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/which-mormon-wives-oc-stars-are-arent-back-for-season-2/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "I'm Ordering Holiday Gifts on Sale From Ugg, Kiehl's and More \u2014 Under $100",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/editor-approved-holiday-gifts-black-friday-sale-amazon/",
+      "title": "These Belted Wrap Coats Are Beyond Flattering on Women Over 40",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/belted-wrap-coats-winter-style/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Selena Gomez\u2019s Exact Cozy Uggs Are on Sale for Black Friday",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/selena-gomez-exact-uggs-micro-boots-sale-amazon/",
+      "title": "These 19 Rich-Mom Lounge Sets Are Too Sleek to Only Wear on the Couch",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/rich-mom-style-lounge-sets-amazon/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Run! Taylor Swift's Exact Cool-Girl Sneakers Are on Major Sale on Amazon",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/taylor-swift-reebok-sneakers-amazon-deal/",
+      "title": "Jennifer Aniston's Favorite Comfy Sneaker That She Wears 'A Lot' Are on Sale",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/jennifer-aniston-new-balance-sneakers-on-sale/",
       "sourceName": "usmagazine.com"
     }
   ]
