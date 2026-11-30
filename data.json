@@ -1,133 +1,133 @@
 {
-  "dateLabel": "29 11 2026",
+  "dateLabel": "30 11 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
     "currency": "USD",
-    "price": 628.96,
-    "change": 39.14,
-    "changePercent": 6.6359,
-    "fetchedAt": "2026-11-29T18:56:19.960971+00:00"
+    "price": 633.47,
+    "change": 23.58,
+    "changePercent": 3.8663,
+    "fetchedAt": "2026-11-30T23:48:13.293031+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-      "sourceUrl": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+      "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+      "sourceUrl": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Voting underway in Spain\u2019s election that could pull Madrid closer to Trump\u2019s Washington",
-      "sourceUrl": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+      "sourceUrl": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Netflix's gaming strategy is maturing. Will it pay off?",
-      "sourceUrl": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+      "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+      "sourceUrl": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "K-beauty\u2019s global boom draws investors \u2014 but can the growth last?",
-      "sourceUrl": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+      "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+      "sourceUrl": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "AI data center boom strains construction labor across the U.S.",
-      "sourceUrl": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "title": "Netflix taps seasoned WBD execs for new film label",
+      "sourceUrl": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "tech",
-      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "title": "I love this gaming \u2018laptop,\u2019 and now that it\u2019s $500 off for Cyber Monday, you can too",
+      "sourceUrl": "https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale",
+      "sourceName": "theverge.com"
+    },
+    {
+      "category": "tech",
+      "title": "A mystery cybersecurity paper is sowing panic in the AI world",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "sourceName": "theverge.com"
+    },
+    {
+      "category": "tech",
+      "title": "The best Cyber Monday deals we\u2019ve found so far",
+      "sourceUrl": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "sourceName": "theverge.com"
+    },
+    {
+      "category": "tech",
+      "title": "Ugreen\u2019s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16",
+      "sourceUrl": "https://www.theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale",
+      "sourceName": "theverge.com"
+    },
+    {
+      "category": "tech",
+      "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
       "sourceUrl": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
       "sourceName": "theverge.com"
     },
     {
-      "category": "tech",
-      "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
-      "sourceUrl": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
-      "sourceName": "theverge.com"
-    },
-    {
-      "category": "tech",
-      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
-      "sourceUrl": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-      "sourceName": "theverge.com"
-    },
-    {
-      "category": "tech",
-      "title": "How GoPro built a better action camera at the exact right time",
-      "sourceUrl": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
-      "sourceName": "theverge.com"
-    },
-    {
-      "category": "tech",
-      "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
-      "sourceUrl": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
-      "sourceName": "theverge.com"
-    },
-    {
       "category": "nyc",
-      "title": "Flushing burial ground once paved over by Robert Moses to receive major funding for update",
-      "sourceUrl": "https://gothamist.com/news/flushing-burial-ground-once-paved-over-by-robert-moses-to-receive-major-funding-for-update",
+      "title": "NYC panel eyes key vote on iconic West Park Presbyterian Church",
+      "sourceUrl": "https://gothamist.com/news/nyc-panel-eyes-key-vote-on-iconic-west-park-presbyterian-church",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "NY Senate Leader Andrea Stewart-Cousins' death leaves Dems scrambling to figure out what's next",
-      "sourceUrl": "https://gothamist.com/news/ny-senate-leader-andrea-stewart-cousins-death-leaves-dems-scrambling-to-figure-out-whats-next",
+      "title": "Brooklyn DA won't prosecute 1 of 2 men arrested after body found in shopping cart",
+      "sourceUrl": "https://gothamist.com/news/brooklyn-da-wont-prosecute-1-of-2-men-arrested-after-body-found-in-shopping-cart",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Prospect Park forest makes miraculous recovery 2 years after fire",
-      "sourceUrl": "https://gothamist.com/news/prospect-park-forest-makes-miraculous-recovery-2-years-after-fire",
+      "title": "76-year-old man dies in NYC correction department custody",
+      "sourceUrl": "https://gothamist.com/news/76-year-old-man-dies-in-nyc-correction-department-custody",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "100th Macy's Thanksgiving Day Parade steps off in Manhattan after postponement",
-      "sourceUrl": "https://gothamist.com/news/100th-macys-thanksgiving-day-parade-steps-off-in-manhattan-after-postponement",
+      "title": "The long, dark nights of December bring one of the best meteor showers of the year",
+      "sourceUrl": "https://gothamist.com/news/the-long-dark-nights-of-december-bring-one-of-the-best-meteor-showers-of-the-year",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "The number of vacant NYC storefronts is growing, report says",
-      "sourceUrl": "https://gothamist.com/news/the-number-of-vacant-nyc-storefronts-is-growing-report-says",
+      "title": "Advocates call for accountability after death of 15-year-old in juvenile detention",
+      "sourceUrl": "https://gothamist.com/news/advocates-call-for-accountability-after-death-of-15-year-old-in-juvenile-detention",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "Who Did [Spoiler] Kill on 'Hunting Wives'? Cast Weighs In Before Season 3",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/hunting-wives-cast-guesses-who-margo-killed-before-season-3/",
+      "title": "Don't Miss Amazon's Best Sale of the Year! 50 Best Cyber Monday Deals to Shop Now",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/amazon-cyber-monday-best-deals/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Which 'Mormon Wives: OC' Stars Are \u2014 And Aren't \u2014 Returning for Season 2?",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/which-mormon-wives-oc-stars-are-arent-back-for-season-2/",
+      "title": "Gypsy Rose Blanchard Returns to IG After Ken Urker's Death, Poses With Nick Lee",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/gypsy-rose-blanchard-returns-to-instagram-after-ken-urkers-death/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "These Belted Wrap Coats Are Beyond Flattering on Women Over 40",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/belted-wrap-coats-winter-style/",
+      "title": "Katie Holmes Uses This 10-in-1 Caviar Hair Cream \u2014 On Sale!",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/katie-holmes-caviar-leave-in-hair-cream/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "These 19 Rich-Mom Lounge Sets Are Too Sleek to Only Wear on the Couch",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/rich-mom-style-lounge-sets-amazon/",
+      "title": "Francia Raisa Reflects on Dating 36-Year-Old Man at 17: 'I Was Groomed'",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/francia-raisa-recalls-dating-36-year-old-man-when-she-was-17/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Jennifer Aniston's Favorite Comfy Sneaker That She Wears 'A Lot' Are on Sale",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/jennifer-aniston-new-balance-sneakers-on-sale/",
+      "title": "Miranda Lambert, Mariah Carey, KJ Apa and More!",
+      "sourceUrl": "https://www.usmagazine.com/hot-pics/",
       "sourceName": "usmagazine.com"
     }
   ]
