@@ -1,133 +1,133 @@
 {
-  "dateLabel": "02 12 2026",
+  "dateLabel": "03 12 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
     "currency": "USD",
-    "price": 647.97,
-    "change": 19.01,
-    "changePercent": 3.0224,
-    "fetchedAt": "2026-12-02T08:21:25.852906+00:00"
+    "price": 646.3,
+    "change": 12.83,
+    "changePercent": 2.0254,
+    "fetchedAt": "2026-12-03T12:59:41.700793+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "sourceUrl": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "title": "Nvidia\u2019s chips helped train a Chinese satellite\u2019s AI. Then Iran used it to attack the U.S.",
+      "sourceUrl": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
-      "sourceUrl": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html",
+      "title": "Bitcoin plunges 13% as quantum security worries grow",
+      "sourceUrl": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Nvidia CEO Jensen Huang had \u2018willful blindness\u2019 on chips and national security, Mast says",
-      "sourceUrl": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+      "title": "'Do not ignore this\u2019: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+      "sourceUrl": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-      "sourceUrl": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+      "title": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
+      "sourceUrl": "https://www.cnbc.com/2026/12/03/norway-nobel-peace-chair-trump-slammed-prize.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
-      "sourceUrl": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+      "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
+      "sourceUrl": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "tech",
-      "title": "Congress passed a giant infrastructure bill",
-      "sourceUrl": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+      "title": "2026 showed that Windows cannot be Xbox",
+      "sourceUrl": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Jensen Huang\u2019s congressional gauntlet is just getting started",
-      "sourceUrl": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Itch.io announces indie game festival after Steam cancellation",
-      "sourceUrl": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
+      "title": "Nvidia\u2019s head lawyer just made Jensen Huang look even worse",
+      "sourceUrl": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "sourceUrl": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "title": "GameStop is auctioning off the \u2018Game Informer Vault\u2019",
+      "sourceUrl": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Best Buy is selling physical movies in stores again",
-      "sourceUrl": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
+      "title": "The iPhone Duo might have more hinge issues",
+      "sourceUrl": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
       "sourceName": "theverge.com"
     },
     {
       "category": "nyc",
-      "title": "NJ Gov. Sherrill: We must protect NJ from assault weapons if Supreme Court strikes bans",
-      "sourceUrl": "https://gothamist.com/news/nj-gov-sherrill-we-must-protect-nj-from-assault-weapons-if-supreme-court-strikes-bans",
+      "title": "NYC Council poised to pass sweeping e-bike safety measures including speed limits, plates",
+      "sourceUrl": "https://gothamist.com/news/nyc-council-poised-to-pass-sweeping-e-bike-safety-measures-including-speed-limits-plates",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Mother of teen who died in NYC juvenile detention asks judge for records",
-      "sourceUrl": "https://gothamist.com/news/mother-of-teen-who-died-in-nyc-juvenile-detention-asks-judge-for-records",
+      "title": "City Council set to expand access to free abortion medication at NYC clinics",
+      "sourceUrl": "https://gothamist.com/news/city-council-set-to-expand-access-to-free-abortion-medication-at-nyc-clinics",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Killing of Bronx teen Javits Frimpong does not appear linked to bullying, DA says",
-      "sourceUrl": "https://gothamist.com/news/killing-of-bronx-teen-javits-frimpong-does-not-appear-linked-to-bullying-da-says",
+      "title": "'Hunger Games' vs. 'hidden gems': Inside NYC's grueling high school admissions process",
+      "sourceUrl": "https://gothamist.com/news/hunger-games-vs-hidden-gems-inside-nycs-grueling-high-school-admissions-process",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "NYC HIV diagnoses fall for first time in 4 years as federal funding dries up",
-      "sourceUrl": "https://gothamist.com/news/nyc-hiv-diagnoses-fall-for-first-time-in-4-years-as-federal-funding-dries-up",
+      "title": "NYPD's Tisch warns of risks as Supreme Court weighs assault weapons bans",
+      "sourceUrl": "https://gothamist.com/news/nypds-tisch-warns-of-risks-as-supreme-court-weighs-assault-weapons-bans",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "NYC inspectors shut down 36 jobsites linked to fatal Flatbush building collapse",
-      "sourceUrl": "https://gothamist.com/news/nyc-inspectors-shut-down-36-jobsites-linked-to-fatal-flatbush-building-collapse",
+      "title": "Jersey City hospital operator accused of \u2018illegal\u2019 actions to face reckoning from state",
+      "sourceUrl": "https://gothamist.com/news/jersey-city-hospital-operator-facing-state-crackdown-after-latest-attempt-to-reopen",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "NFL Legend Warren Sapp Arrested, Accused of Trespassing and Officer Battery",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/nfl-star-warren-sapp-arrested-accused-of-battery-on-officer/",
+      "title": "Amanda Batula and West Wilson Make Red Carpet Debut After Scandal",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/amanda-batula-and-west-wilson-make-red-carpet-debut/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Meg Ryan Sued by Former Assistant for 'Outrageous' Discrimination, Harassment",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/meg-ryan-sued-by-ex-assistant-for-outrageous-discrimination/",
+      "title": "Kourtney Kardashian, Travis Barker Break Silence on Claims He Never Sees Her",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/kourtney-kardashian-travis-barker-address-claims-he-never-sees-her/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Amber Riley Tearfully Asks for GoFundMe Donations to Help Sister After Fire",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/amber-riley-launches-gofundme-to-help-sister-after-fire/",
+      "title": "'Dune: Part Three' Stars Bring Otherworldly Style to Red Carpet: Zendaya, More",
+      "sourceUrl": "https://www.usmagazine.com/stylish/pictures/dune-part-three-world-premiere-red-carpet-zendaya-more/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Erin Andrews Has a Message for Fans Reacting to Tom Brady's Viral Leg Touch",
-      "sourceUrl": "https://www.usmagazine.com/sports/news/erin-andrews-addresses-viral-tom-brady-leg-touch-moment/",
+      "title": "Ditch the Crossbody \u2014 Jennifer Lopez's Sleek Clutch Screams 'NYC Rich Mom'",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/jennifer-lopez-black-clutch-look-for-less/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "All the 2026 Celebrity Holiday Cards You Wish Landed in Your Mailbox",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/the-best-celebrity-holiday-cards-that-missed-your-mailbox/",
+      "title": "Will Smith, Jada Pinkett Smith Make Rare Appearance After Fire at L.A. Home",
+      "sourceUrl": "https://www.usmagazine.com/stylish/news/will-smith-and-jada-pinkett-smith-make-rare-appearance/",
       "sourceName": "usmagazine.com"
     }
   ]
