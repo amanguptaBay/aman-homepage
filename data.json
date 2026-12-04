@@ -1,133 +1,133 @@
 {
-  "dateLabel": "03 12 2026",
+  "dateLabel": "04 12 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
     "currency": "USD",
-    "price": 646.3,
-    "change": 12.83,
-    "changePercent": 2.0254,
-    "fetchedAt": "2026-12-03T12:59:41.700793+00:00"
+    "price": 628.51,
+    "change": -17.79,
+    "changePercent": -2.7526,
+    "fetchedAt": "2026-12-04T19:30:20.602143+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "Nvidia\u2019s chips helped train a Chinese satellite\u2019s AI. Then Iran used it to attack the U.S.",
-      "sourceUrl": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+      "sourceUrl": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Bitcoin plunges 13% as quantum security worries grow",
-      "sourceUrl": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "sourceUrl": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "'Do not ignore this\u2019: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-      "sourceUrl": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "title": "Trump says he \u2018saw nothing criminal\u2019 in Huang\u2019s testimony, wants Congress to wrap hearings",
+      "sourceUrl": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
-      "sourceUrl": "https://www.cnbc.com/2026/12/03/norway-nobel-peace-chair-trump-slammed-prize.html",
+      "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+      "sourceUrl": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
-      "sourceUrl": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
+      "title": "Potential government shutdown could derail holiday travel",
+      "sourceUrl": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "tech",
-      "title": "2026 showed that Windows cannot be Xbox",
-      "sourceUrl": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
+      "title": "Trump is flip-flopping on Jensen Huang \u2014 or is he?",
+      "sourceUrl": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "title": "Apple\u2019s latest entry-level AirPods are on sale for just $99 today",
+      "sourceUrl": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Nvidia\u2019s head lawyer just made Jensen Huang look even worse",
-      "sourceUrl": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+      "title": "Sonos adds iPhone home screen widgets to its iOS app",
+      "sourceUrl": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "GameStop is auctioning off the \u2018Game Informer Vault\u2019",
-      "sourceUrl": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+      "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+      "sourceUrl": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "The iPhone Duo might have more hinge issues",
-      "sourceUrl": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+      "title": "Jensen Huang\u2019s testimony does not compute",
+      "sourceUrl": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
       "sourceName": "theverge.com"
     },
     {
       "category": "nyc",
-      "title": "NYC Council poised to pass sweeping e-bike safety measures including speed limits, plates",
-      "sourceUrl": "https://gothamist.com/news/nyc-council-poised-to-pass-sweeping-e-bike-safety-measures-including-speed-limits-plates",
+      "title": "Subway fire at Brooklyn construction site leaves 2 injured, including an MTA worker",
+      "sourceUrl": "https://gothamist.com/news/subway-fire-at-brooklyn-construction-site-leaves-2-injured-including-an-mta-worker",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "City Council set to expand access to free abortion medication at NYC clinics",
-      "sourceUrl": "https://gothamist.com/news/city-council-set-to-expand-access-to-free-abortion-medication-at-nyc-clinics",
+      "title": "Should Lower Manhattan become NYC's first car-free neighborhood?",
+      "sourceUrl": "https://gothamist.com/news/should-lower-manhattan-become-nycs-first-car-free-neighborhood",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "'Hunger Games' vs. 'hidden gems': Inside NYC's grueling high school admissions process",
-      "sourceUrl": "https://gothamist.com/news/hunger-games-vs-hidden-gems-inside-nycs-grueling-high-school-admissions-process",
+      "title": "Shelley Mayer, a Yonkers Democrat, set to be NY's next Senate Majority Leader",
+      "sourceUrl": "https://gothamist.com/news/shelley-mayer-yonkers-democrat-next-majority-leader",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "NYPD's Tisch warns of risks as Supreme Court weighs assault weapons bans",
-      "sourceUrl": "https://gothamist.com/news/nypds-tisch-warns-of-risks-as-supreme-court-weighs-assault-weapons-bans",
+      "title": "NYPD: Mom of 2 fatally stabbed in Queens bagel shop in apparent murder-suicide",
+      "sourceUrl": "https://gothamist.com/news/nypd-mom-of-2-fatally-stabbed-in-queens-bagel-shop-in-apparent-murder-suicide",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Jersey City hospital operator accused of \u2018illegal\u2019 actions to face reckoning from state",
-      "sourceUrl": "https://gothamist.com/news/jersey-city-hospital-operator-facing-state-crackdown-after-latest-attempt-to-reopen",
+      "title": "Early Addition: If it isn't Lana Del Rey singing about pancakes and Christmas",
+      "sourceUrl": "https://gothamist.com/news/early-addition-if-it-isnt-lana-del-rey-singing-about-pancakes-and-christmas",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "Amanda Batula and West Wilson Make Red Carpet Debut After Scandal",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/amanda-batula-and-west-wilson-make-red-carpet-debut/",
+      "title": "Kelsea Ballerini, Alessandra Ambrosio, Kylie Jenner and More!",
+      "sourceUrl": "https://www.usmagazine.com/hot-pics/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Kourtney Kardashian, Travis Barker Break Silence on Claims He Never Sees Her",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/kourtney-kardashian-travis-barker-address-claims-he-never-sees-her/",
+      "title": "Stay Energized and Well Rested With These Herbal Supplements",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/herbal-supplements-the-vitamin-shoppe/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "'Dune: Part Three' Stars Bring Otherworldly Style to Red Carpet: Zendaya, More",
-      "sourceUrl": "https://www.usmagazine.com/stylish/pictures/dune-part-three-world-premiere-red-carpet-zendaya-more/",
+      "title": "How Did 'Selling Sunset' Address the Show's Numerous Offscreen Cast Exits?",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/how-selling-sunset-season-10-addressed-shows-numerous-cast-exits/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Ditch the Crossbody \u2014 Jennifer Lopez's Sleek Clutch Screams 'NYC Rich Mom'",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/jennifer-lopez-black-clutch-look-for-less/",
+      "title": "Erin Napier Dishes on Her Favorite Festive Treats, Holiday Decor and Traditions",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/erin-napier-shares-christmas-traditions-decorating-tips-and-more/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Will Smith, Jada Pinkett Smith Make Rare Appearance After Fire at L.A. Home",
-      "sourceUrl": "https://www.usmagazine.com/stylish/news/will-smith-and-jada-pinkett-smith-make-rare-appearance/",
+      "title": "Natalie Portman Talks Influencers in Hollywood, New Film \u2018The Gallerist\u2019",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/natalie-portman-talks-influencers-in-hollywood-the-gallerist/",
       "sourceName": "usmagazine.com"
     }
   ]
