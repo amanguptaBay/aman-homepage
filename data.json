@@ -1,133 +1,133 @@
 {
-  "dateLabel": "04 12 2026",
+  "dateLabel": "05 12 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
     "currency": "USD",
-    "price": 628.51,
-    "change": -17.79,
-    "changePercent": -2.7526,
-    "fetchedAt": "2026-12-04T19:30:20.602143+00:00"
+    "price": 625.7,
+    "change": -20.6,
+    "changePercent": -3.1874,
+    "fetchedAt": "2026-12-05T18:59:44.188932+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-      "sourceUrl": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+      "sourceUrl": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-      "sourceUrl": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+      "title": "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show",
+      "sourceUrl": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Trump says he \u2018saw nothing criminal\u2019 in Huang\u2019s testimony, wants Congress to wrap hearings",
-      "sourceUrl": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "sourceUrl": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-      "sourceUrl": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+      "title": "Jensen Huang\u2019s drubbing in Washington has open-source AI developers on edge",
+      "sourceUrl": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Potential government shutdown could derail holiday travel",
-      "sourceUrl": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+      "title": "Trump names Michael Waltz as White House press secretary",
+      "sourceUrl": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "tech",
-      "title": "Trump is flip-flopping on Jensen Huang \u2014 or is he?",
-      "sourceUrl": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "title": "Hallmark\u2019s PlayStation ornament is a great console replica for just $20",
+      "sourceUrl": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Apple\u2019s latest entry-level AirPods are on sale for just $99 today",
-      "sourceUrl": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "sourceUrl": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Sonos adds iPhone home screen widgets to its iOS app",
-      "sourceUrl": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+      "title": "Solitaire is having a moment",
+      "sourceUrl": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
-      "sourceUrl": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+      "title": "A great new app for saving almost anything",
+      "sourceUrl": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Jensen Huang\u2019s testimony does not compute",
-      "sourceUrl": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "sourceUrl": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
       "sourceName": "theverge.com"
     },
     {
       "category": "nyc",
-      "title": "Subway fire at Brooklyn construction site leaves 2 injured, including an MTA worker",
-      "sourceUrl": "https://gothamist.com/news/subway-fire-at-brooklyn-construction-site-leaves-2-injured-including-an-mta-worker",
+      "title": "Luigi Mangione asks for 25-year sentence; lawyers argue chronic pain drove him to kill",
+      "sourceUrl": "https://gothamist.com/news/luigi-mangione-asks-for-25-years-attorneys-argue-chronic-pain-drove-him-to-kill",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Should Lower Manhattan become NYC's first car-free neighborhood?",
-      "sourceUrl": "https://gothamist.com/news/should-lower-manhattan-become-nycs-first-car-free-neighborhood",
+      "title": "Even when the weather's frightful, these NYC holiday markets are delightful",
+      "sourceUrl": "https://gothamist.com/news/even-when-the-weathers-frightful-these-nyc-holiday-markets-are-delightful",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Shelley Mayer, a Yonkers Democrat, set to be NY's next Senate Majority Leader",
-      "sourceUrl": "https://gothamist.com/news/shelley-mayer-yonkers-democrat-next-majority-leader",
+      "title": "Retired firefighter charged with DWI in Staten Island crash that killed NYPD officer",
+      "sourceUrl": "https://gothamist.com/news/retired-firefighter-charged-with-dwi-in-staten-island-crash-that-killed-nypd-officer",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "NYPD: Mom of 2 fatally stabbed in Queens bagel shop in apparent murder-suicide",
-      "sourceUrl": "https://gothamist.com/news/nypd-mom-of-2-fatally-stabbed-in-queens-bagel-shop-in-apparent-murder-suicide",
+      "title": "Immigrant chef brutally beaten by teens on subway platform has died, officials said.",
+      "sourceUrl": "https://gothamist.com/news/immigrant-chef-brutally-beaten-by-teens-on-subway-platform-has-died-officials-said",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Early Addition: If it isn't Lana Del Rey singing about pancakes and Christmas",
-      "sourceUrl": "https://gothamist.com/news/early-addition-if-it-isnt-lana-del-rey-singing-about-pancakes-and-christmas",
+      "title": "Health dept. says DNA helped track summer Legionnaires\u2019 outbreaks to Guggenheim, college",
+      "sourceUrl": "https://gothamist.com/news/h",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "Kelsea Ballerini, Alessandra Ambrosio, Kylie Jenner and More!",
-      "sourceUrl": "https://www.usmagazine.com/hot-pics/",
+      "title": "Last Chance! Amazon Still Has Ugg, Levi\u2019s and Kate Spade on Sale",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/amazon-cyber-week-last-chance-deals/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Stay Energized and Well Rested With These Herbal Supplements",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/herbal-supplements-the-vitamin-shoppe/",
+      "title": "Love Kate Middleton's $180 Comfy Clogs? We Found a $35 Twin",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/kate-middleton-comfy-clogs-look-for-less/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "How Did 'Selling Sunset' Address the Show's Numerous Offscreen Cast Exits?",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/how-selling-sunset-season-10-addressed-shows-numerous-cast-exits/",
+      "title": "These \u2018Soft, Stretchy\u2019 Pants Look Like Polished Trousers (But Feel Like Sweats)",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/egockal-barrel-travel-pants-amazon/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Erin Napier Dishes on Her Favorite Festive Treats, Holiday Decor and Traditions",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/erin-napier-shares-christmas-traditions-decorating-tips-and-more/",
+      "title": "Your LBD Has Competition! 17 Emerald Green Dresses That Look *so* Expensive",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/luxe-looking-emerald-green-dresses/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Natalie Portman Talks Influencers in Hollywood, New Film \u2018The Gallerist\u2019",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/natalie-portman-talks-influencers-in-hollywood-the-gallerist/",
+      "title": "Psst! Khloe Kardashian's Exact Ugg Slippers Are Still on Amazon",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/khloe-kardashian-coquette-ugg-slippers-amazon/",
       "sourceName": "usmagazine.com"
     }
   ]
