@@ -1,5 +1,5 @@
 {
-  "dateLabel": "05 12 2026",
+  "dateLabel": "06 12 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
@@ -7,13 +7,31 @@
     "price": 625.7,
     "change": -20.6,
     "changePercent": -3.1874,
-    "fetchedAt": "2026-12-05T18:59:44.188932+00:00"
+    "fetchedAt": "2026-12-06T18:57:20.683493+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-      "sourceUrl": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+      "sourceUrl": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "sourceName": "cnbc.com"
+    },
+    {
+      "category": "business",
+      "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+      "sourceUrl": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+      "sourceName": "cnbc.com"
+    },
+    {
+      "category": "business",
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "sourceUrl": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+      "sourceName": "cnbc.com"
+    },
+    {
+      "category": "business",
+      "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+      "sourceUrl": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
       "sourceName": "cnbc.com"
     },
     {
@@ -23,111 +41,93 @@
       "sourceName": "cnbc.com"
     },
     {
-      "category": "business",
-      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-      "sourceUrl": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-      "sourceName": "cnbc.com"
-    },
-    {
-      "category": "business",
-      "title": "Jensen Huang\u2019s drubbing in Washington has open-source AI developers on edge",
-      "sourceUrl": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
-      "sourceName": "cnbc.com"
-    },
-    {
-      "category": "business",
-      "title": "Trump names Michael Waltz as White House press secretary",
-      "sourceUrl": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-      "sourceName": "cnbc.com"
-    },
-    {
       "category": "tech",
-      "title": "Hallmark\u2019s PlayStation ornament is a great console replica for just $20",
-      "sourceUrl": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "title": "The uncredited father of the CD has died",
+      "sourceUrl": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "sourceUrl": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "title": "YouTube is demonetizing AI music",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Solitaire is having a moment",
-      "sourceUrl": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "title": "Framework\u2019s Laptop 12 is still flawed but it\u2019s more fun with Linux",
+      "sourceUrl": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "A great new app for saving almost anything",
-      "sourceUrl": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "title": "There are too many yearly app recaps",
+      "sourceUrl": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "sourceUrl": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
       "sourceName": "theverge.com"
     },
     {
       "category": "nyc",
-      "title": "Luigi Mangione asks for 25-year sentence; lawyers argue chronic pain drove him to kill",
-      "sourceUrl": "https://gothamist.com/news/luigi-mangione-asks-for-25-years-attorneys-argue-chronic-pain-drove-him-to-kill",
+      "title": "Mamdani taps new criminal justice director as NYC eyes Rikers closure",
+      "sourceUrl": "https://gothamist.com/news/mamdani-taps-new-criminal-justice-director-as-nyc-eyes-rikers-closure",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Even when the weather's frightful, these NYC holiday markets are delightful",
-      "sourceUrl": "https://gothamist.com/news/even-when-the-weathers-frightful-these-nyc-holiday-markets-are-delightful",
+      "title": "Schumer to retire from the Senate in 2028: 'This is where I pass the baton'",
+      "sourceUrl": "https://gothamist.com/news/schumer-to-retire-from-the-senate-its-time-to-pass-the-torch",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Retired firefighter charged with DWI in Staten Island crash that killed NYPD officer",
-      "sourceUrl": "https://gothamist.com/news/retired-firefighter-charged-with-dwi-in-staten-island-crash-that-killed-nypd-officer",
+      "title": "El Ni\u00f1o dims hopes for a white winter in NYC",
+      "sourceUrl": "https://gothamist.com/news/el-ni%C3%B1o-dims-hopes-for-a-white-winter-in-nyc",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Immigrant chef brutally beaten by teens on subway platform has died, officials said.",
-      "sourceUrl": "https://gothamist.com/news/immigrant-chef-brutally-beaten-by-teens-on-subway-platform-has-died-officials-said",
+      "title": "Thousands rally on Saturday for victim of Brooklyn subway attack",
+      "sourceUrl": "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Health dept. says DNA helped track summer Legionnaires\u2019 outbreaks to Guggenheim, college",
-      "sourceUrl": "https://gothamist.com/news/h",
+      "title": "Brooklyn arts fest 'Press Play' canceled after fallout from Pioneer Works\u2019 Palantir party",
+      "sourceUrl": "https://gothamist.com/news/brooklyn-arts-fest-press-play-canceled-after-fallout-from-pioneer-works-palantir-party",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "Last Chance! Amazon Still Has Ugg, Levi\u2019s and Kate Spade on Sale",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/amazon-cyber-week-last-chance-deals/",
+      "title": "'Tracker' EP Reveals If There Will Be New Cast Exits After Past Changes",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/tracker-ep-reveals-if-there-will-be-new-cast-exits-after-changes/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Love Kate Middleton's $180 Comfy Clogs? We Found a $35 Twin",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/kate-middleton-comfy-clogs-look-for-less/",
+      "title": "'Selling Sunset' Creator Explains Season 10 Changes After Cast Exits",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/selling-sunset-creator-explains-season-10-changes-after-cast-exits/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "These \u2018Soft, Stretchy\u2019 Pants Look Like Polished Trousers (But Feel Like Sweats)",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/egockal-barrel-travel-pants-amazon/",
+      "title": "17 Luxe Creamy White Sweaters That Look Straight Out of a Boutique",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/cream-white-sweaters-chic-winter-style/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Your LBD Has Competition! 17 Emerald Green Dresses That Look *so* Expensive",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/luxe-looking-emerald-green-dresses/",
+      "title": "Reese Witherspoon's 'It'-Girl Sweater Has 1 Detail That's *So* Elevated",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/reese-witherspoon-mock-neck-sweater-look-for-less/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Psst! Khloe Kardashian's Exact Ugg Slippers Are Still on Amazon",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/khloe-kardashian-coquette-ugg-slippers-amazon/",
+      "title": "I Wear a Size 34 \u201417 Winter Pants Styles That Comfortably Fit My Hips",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/curve-friendly-flattering-winter-pants/",
       "sourceName": "usmagazine.com"
     }
   ]
