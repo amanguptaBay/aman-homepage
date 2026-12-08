@@ -4,130 +4,130 @@
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
     "currency": "USD",
-    "price": 650.6,
-    "change": 23.09,
-    "changePercent": 3.6796,
-    "fetchedAt": "2026-12-08T00:09:54.674503+00:00"
+    "price": 660.62,
+    "change": 34.92,
+    "changePercent": 5.5809,
+    "fetchedAt": "2026-12-08T22:08:44.419261+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-      "sourceUrl": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "sourceUrl": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-      "sourceUrl": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+      "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
+      "sourceUrl": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Bitcoin volatility surpasses FTX collapse turmoil",
-      "sourceUrl": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
+      "title": "Lululemon says it will exit footwear category, reports declining sales",
+      "sourceUrl": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
-      "sourceUrl": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html",
+      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "sourceUrl": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-      "sourceUrl": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+      "title": "Congress scrambles to avoid government shutdown looming days away",
+      "sourceUrl": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "tech",
-      "title": "The Verge\u2019s 2026 fitness and wellness gift guide",
-      "sourceUrl": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "The Verge\u2019s favorite holiday gifts that cost $50 or less",
-      "sourceUrl": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
+      "title": "Apple\u2019s robot HomeView may launch next year",
+      "sourceUrl": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "The Fitbit Edge will now automatically turn off its screen when you\u2019re asleep",
-      "sourceUrl": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
+      "title": "Brand-new PS5 games can ship on disc in 2028",
+      "sourceUrl": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Amazon\u2019s Echo Time is back down to its Black Friday price",
-      "sourceUrl": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
+      "title": "With battery, MagSafe and kickstand, Mophie\u2019s Juice Pack Extreme is the do-it-all iPhone case",
+      "sourceUrl": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Kindle books are getting author commentaries",
-      "sourceUrl": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "sourceUrl": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
       "sourceName": "theverge.com"
     },
     {
       "category": "nyc",
-      "title": "Another humpback whale appears in New York Harbor, making 2026 a record-breaker",
-      "sourceUrl": "https://gothamist.com/news/another-humpback-whale-appears-in-new-york-harbor-making-2026-a-record-breaker",
+      "title": "NYC Council grills university leaders on campus sexual assault policies",
+      "sourceUrl": "https://gothamist.com/news/nyc-council-grills-university-leaders-on-campus-sexual-assault-policies",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "2 boys face murder charges in fatal Brooklyn subway beating",
-      "sourceUrl": "https://gothamist.com/news/prosecutors-plan-murder-charges-against-2-boys-fatal-brooklyn-subway-beating",
+      "title": "Pioneer Works employees demand change, artists cancel performances after Palantir event",
+      "sourceUrl": "https://gothamist.com/arts-entertainment/pioneer-works-employees-demand-change-artists-cancel-performances-after-palantir-event",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "NYPD charges man with punching 1-year-old in Brooklyn",
-      "sourceUrl": "https://gothamist.com/news/nypd-charges-man-with-punching-1-year-old-in-brooklyn",
+      "title": "Hochul sends more National Guard into subways as NYPD steps up presence after Liang attack",
+      "sourceUrl": "https://gothamist.com/news/hochul-sends-more-national-guard-into-subways-as-nypd-steps-up-presence-after-liang-attack",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Brooklyn jogger murder suspect declares \u2018I\u2019m guilty\u2019 in open court",
-      "sourceUrl": "https://gothamist.com/news/brooklyn-jogger-murder-suspect-declares-im-guilty-in-open-court",
+      "title": "The Essence Festival needs a home. Newark's ready to party.",
+      "sourceUrl": "https://gothamist.com/news/the-essence-festival-needs-a-home-newarks-ready-to-party",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Central Park is getting a new soccer field, albeit a 'mini' one",
-      "sourceUrl": "https://gothamist.com/news/central-park-is-getting-a-new-soccer-field-albeit-a-mini-one",
+      "title": "Business leaders angered by NY Gov. Hochul\u2019s tax plan",
+      "sourceUrl": "https://gothamist.com/news/business-leaders-angered-by-ny-gov-hochuls-tax-plan",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "Woman Sentenced After Killing Granddaughter by Forcing Her to Drink Whiskey",
-      "sourceUrl": "https://www.usmagazine.com/crime-news/news/woman-killed-granddaughter-by-forcing-her-to-drink-whiskey/",
+      "title": "Florence Pugh, Katharine McPhee, Daniella Karagach and More!",
+      "sourceUrl": "https://www.usmagazine.com/hot-pics/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Viola Davis Suddenly Exits Paramount Show 'Ascent' in Surprise Cast Change",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/viola-davis-exits-paramounts-ascent-in-surprise-change/",
+      "title": "Mike Colter Jokes He's Not a 'Good Target' for Globes Host Nikki Glaser",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/mike-colter-isnt-a-good-target-for-golden-globes-host-nikki-glaser/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "'DWTS' Winner Ezra Frech Says Finding a Wife, Starting a Family Is a 'Priority'",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/dwts-ezra-frech-says-finding-his-future-wife-is-a-priority/",
+      "title": "Dak Prescott Gets Brutally Honest About Cowboys' Future After Ugly Loss",
+      "sourceUrl": "https://www.usmagazine.com/sports/news/dak-prescott-discusses-cowboys-future-after-ugly-loss/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Macy's Slashed Prices on 500+ Rich-Mom Fashion Pieces \u2014 Score up to 87% Off",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/macys-friends-and-family-sale-deals/",
+      "title": "Pink Files for Divorce From Carey Hart After Nearly 21 Years of Marriage",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/pink-files-for-divorce-from-carey-hart-after-20-years/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Lindsay Clancy's Lawyers Slam Karen Read Comparison Amid Appeal Attempt",
-      "sourceUrl": "https://www.usmagazine.com/crime-news/news/lindsay-clancys-lawyers-slam-karen-read-comparison/",
+      "title": "Bye, Bulky Knits! These Sweaters Are Much More Flattering for 40+ Women",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/lightweight-sweaters-women-over-40-amazon/",
       "sourceName": "usmagazine.com"
     }
   ]
