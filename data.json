@@ -1,133 +1,133 @@
 {
-  "dateLabel": "10 12 2026",
+  "dateLabel": "11 12 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
     "currency": "USD",
-    "price": 651.17,
-    "change": 0.57,
-    "changePercent": 0.0876,
-    "fetchedAt": "2026-12-10T01:11:13.115342+00:00"
+    "price": 649.34,
+    "change": -11.28,
+    "changePercent": -1.7075,
+    "fetchedAt": "2026-12-11T03:59:06.294302+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-      "sourceUrl": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+      "sourceUrl": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-      "sourceUrl": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+      "title": "Nvidia\u2019s China problem: A map through the indictments",
+      "sourceUrl": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Senate stumbles on funding proposal, as shutdown looms",
-      "sourceUrl": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+      "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+      "sourceUrl": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
-      "sourceUrl": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+      "sourceUrl": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-      "sourceUrl": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
+      "sourceUrl": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "tech",
-      "title": "House House confirms it pulled Untitled Goose Game from Xbox",
-      "sourceUrl": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+      "title": "Big Walk developer says \u2018Free Palestine\u2019 and calls for Xbox boycott at The Game Awards",
+      "sourceUrl": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "title": "Fallout season 3 streams in the summer",
+      "sourceUrl": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Dune: Part Three ends the trilogy in breathtaking form",
-      "sourceUrl": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
+      "title": "The next BioShock is a new shooter called Memento Mori",
+      "sourceUrl": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Just how shady is Trump\u2019s Nvidia stock?",
-      "sourceUrl": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+      "title": "The Game Awards 2026: All the biggest news and trailers",
+      "sourceUrl": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "The Verge\u2019s 2026 gift guide for dads",
-      "sourceUrl": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
+      "sourceUrl": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
       "sourceName": "theverge.com"
     },
     {
       "category": "nyc",
-      "title": "Mamdani apologizes for slow response to fatal beating of immigrant chef",
-      "sourceUrl": "https://gothamist.com/news/mamdani-apologizes-for-response-to-fatal-beating-of-immigrant-chef",
+      "title": "NYPD says this year's spike in subway killing stats partly due to 2025 attacks",
+      "sourceUrl": "https://gothamist.com/news/nypd-says-spike-in-subway-killing-stats-partly-due-to-2025-attacks",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Charges against Chinatown killing suspect upgraded to first-degree murder",
-      "sourceUrl": "https://gothamist.com/news/charges-against-chinatown-killing-suspect-upgraded-to-first-degree-murder",
+      "title": "Ho, ho, no: SantaCon ready to make Manhattan a headache for NYC locals Saturday",
+      "sourceUrl": "https://gothamist.com/news/ho-ho-no-santacon-ready-to-make-manhattan-a-headache-for-nyc-locals-saturday",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "14-year-old girl charged in Bronx subway slashing",
-      "sourceUrl": "https://gothamist.com/news/14-year-old-girl-charged-in-bronx-subway-slashing",
+      "title": "Ex-Mayor Adams fined for using city aide to fight rats, do chores at his Brooklyn home",
+      "sourceUrl": "https://gothamist.com/news/ex-mayor-adams-fined-for-using-city-aide-to-fight-rats-do-chores-at-his-brooklyn-home",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "No cash, no car: NYPD busts Brooklyn tow truck worker accused of shaking down driver",
-      "sourceUrl": "https://gothamist.com/news/no-cash-no-car-nypd-busts-brooklyn-tow-truck-worker-accused-of-shaking-down-driver",
+      "title": "15-year-old girl may have started incident that killed Jie Cai Liang, prosecutors say",
+      "sourceUrl": "https://gothamist.com/news/15-year-old-girl-may-have-started-incident-that-killed-jie-cai-liang-prosecutors-say",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "AOC is New York\u2019s 2028 Democratic heavyweight favorite",
-      "sourceUrl": "https://gothamist.com/news/aoc-is-new-yorks-2028-democratic-heavyweight-favorite",
+      "title": "Blaze forces Pfizer building evacuation less than 3 months after fire safety violation",
+      "sourceUrl": "https://gothamist.com/news/construction-workers-evacuated-from-old-pfizer-building-that-nearly-collapsed-in-july",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "Welcome to Plathville\u2019s Isaac Plath and Kaylynn Brinkley Are Engaged: Photos",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/welcome-to-plathvilles-isaac-plath-kaylynn-brinkley-engaged/",
+      "title": "90 Day Fiance\u2019s Armando Denies Overstaying His Visa: 'Understand the Facts'",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/90-day-fiances-armando-denies-overstaying-his-visa/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Kate Flannery Found a $12 Red Hair Dye That 'Doesn't Fade'",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/kate-flannery-red-hair-dye/",
+      "title": "L.A. Firefighter Allegedly 'Dragged' Homeless Woman From Tent to Assault Her",
+      "sourceUrl": "https://www.usmagazine.com/crime-news/news/los-angeles-firefighter-accused-of-sexual-assault-attempt/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "911 Dispatch Audio Released After Death of Hannah Berner's Brother-in-Law",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/911-audio-released-after-hannah-berners-brother-in-law-dies/",
+      "title": "Hannah Berner's Brother-in-Law Michael Bishop's Death: Everything to Know",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/hannah-berners-brother-in-law-michaels-death-what-to-know/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Mom on Probation Kept Kids in Dirty Diapers in Home With Horrific Conditions",
-      "sourceUrl": "https://www.usmagazine.com/crime-news/news/mom-kept-kids-in-dirty-diapers-while-living-in-horrific-home/",
+      "title": "Brandi Glanville Shares Hopeful Update on Her \u2018Health and Healing Journey\u2019",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/brandi-glanville-shares-new-update-on-her-health-journey/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Princess Diana's Iconic Revenge Dress Sells for Eye-Popping Price at Auction",
-      "sourceUrl": "https://www.usmagazine.com/stylish/news/princess-dianas-revenge-dress-sells-for-7-2m-at-auction/",
+      "title": "Claude Lemieux\u2019s Daughter Recalls the Last Time She Saw Him Before His Death",
+      "sourceUrl": "https://www.usmagazine.com/sports/news/claude-lemieuxs-daughter-recalls-the-last-time-she-saw-him/",
       "sourceName": "usmagazine.com"
     }
   ]
