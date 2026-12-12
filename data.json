@@ -1,133 +1,133 @@
 {
-  "dateLabel": "11 12 2026",
+  "dateLabel": "12 12 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
     "currency": "USD",
-    "price": 649.34,
-    "change": -11.28,
-    "changePercent": -1.7075,
-    "fetchedAt": "2026-12-11T03:59:06.294302+00:00"
+    "price": 687.34,
+    "change": 36.17,
+    "changePercent": 5.5546,
+    "fetchedAt": "2026-12-12T03:50:45.144208+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-      "sourceUrl": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+      "title": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "sourceUrl": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Nvidia\u2019s China problem: A map through the indictments",
-      "sourceUrl": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+      "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+      "sourceUrl": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-      "sourceUrl": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+      "sourceUrl": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-      "sourceUrl": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+      "title": "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
+      "sourceUrl": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
-      "sourceUrl": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
+      "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+      "sourceUrl": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "tech",
-      "title": "Big Walk developer says \u2018Free Palestine\u2019 and calls for Xbox boycott at The Game Awards",
-      "sourceUrl": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
+      "title": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Fallout season 3 streams in the summer",
-      "sourceUrl": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
+      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+      "sourceUrl": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "The next BioShock is a new shooter called Memento Mori",
-      "sourceUrl": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
+      "title": "Matic is making a robot with arms",
+      "sourceUrl": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "The Game Awards 2026: All the biggest news and trailers",
-      "sourceUrl": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
+      "title": "The Verge\u2019s 2026 holiday gift guide",
+      "sourceUrl": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
-      "sourceUrl": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
+      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+      "sourceUrl": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
       "sourceName": "theverge.com"
     },
     {
       "category": "nyc",
-      "title": "NYPD says this year's spike in subway killing stats partly due to 2025 attacks",
-      "sourceUrl": "https://gothamist.com/news/nypd-says-spike-in-subway-killing-stats-partly-due-to-2025-attacks",
+      "title": "Brooklyn judge delays hearing for girl charged in connection with Jie Cai Liang's death",
+      "sourceUrl": "https://gothamist.com/news/brooklyn-judge-delays-hearing-for-girl-charged-in-connection-with-jie-cai-liangs-death",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Ho, ho, no: SantaCon ready to make Manhattan a headache for NYC locals Saturday",
-      "sourceUrl": "https://gothamist.com/news/ho-ho-no-santacon-ready-to-make-manhattan-a-headache-for-nyc-locals-saturday",
+      "title": "NY bill would let Equinox, other high-end health clubs charge more for membership",
+      "sourceUrl": "https://gothamist.com/news/ny-bill-would-let-equinox-other-high-end-health-clubs-charge-more-for-membership",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Ex-Mayor Adams fined for using city aide to fight rats, do chores at his Brooklyn home",
-      "sourceUrl": "https://gothamist.com/news/ex-mayor-adams-fined-for-using-city-aide-to-fight-rats-do-chores-at-his-brooklyn-home",
+      "title": "We hardly knew Z: MTA announces big changes to J train service",
+      "sourceUrl": "https://gothamist.com/news/we-hardly-knew-z-mta-announces-big-changes-to-j-train-service",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "15-year-old girl may have started incident that killed Jie Cai Liang, prosecutors say",
-      "sourceUrl": "https://gothamist.com/news/15-year-old-girl-may-have-started-incident-that-killed-jie-cai-liang-prosecutors-say",
+      "title": "Subway meltdowns and crime concerns put a sour cap on 2026 for the MTA",
+      "sourceUrl": "https://gothamist.com/news/subway-meltdowns-and-crime-concerns-put-a-sour-cap-on-2026-for-the-mta",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Blaze forces Pfizer building evacuation less than 3 months after fire safety violation",
-      "sourceUrl": "https://gothamist.com/news/construction-workers-evacuated-from-old-pfizer-building-that-nearly-collapsed-in-july",
+      "title": "Early Addition: Birkenstock stock rocked",
+      "sourceUrl": "https://gothamist.com/news/early-addition-birkenstock-stock-rocked",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "90 Day Fiance\u2019s Armando Denies Overstaying His Visa: 'Understand the Facts'",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/90-day-fiances-armando-denies-overstaying-his-visa/",
+      "title": "'Gossip Girl' Author Announces New Book Sequel About 40-Year-Old Blair",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/gossip-girl-author-announces-new-book-on-40-year-old-blair/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "L.A. Firefighter Allegedly 'Dragged' Homeless Woman From Tent to Assault Her",
-      "sourceUrl": "https://www.usmagazine.com/crime-news/news/los-angeles-firefighter-accused-of-sexual-assault-attempt/",
+      "title": "Doctor Killed by Patient in Murder-Suicide After Refusing to Prescribe Meds",
+      "sourceUrl": "https://www.usmagazine.com/crime-news/news/doctor-killed-by-patient-after-refusing-to-prescribe-meds/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Hannah Berner's Brother-in-Law Michael Bishop's Death: Everything to Know",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/hannah-berners-brother-in-law-michaels-death-what-to-know/",
+      "title": "Cher\u2019s Son Elijah Blue Allman\u2019s Conservatorship Battle: What to Know",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/chers-conservatorship-request-over-son-elijah-explained/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Brandi Glanville Shares Hopeful Update on Her \u2018Health and Healing Journey\u2019",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/brandi-glanville-shares-new-update-on-her-health-journey/",
+      "title": "J.K. Rowling Seemingly Pulls Out of 'Harry Potter' TV Premiere",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/j-k-rowling-seemingly-pulls-out-of-harry-potter-tv-premiere/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Claude Lemieux\u2019s Daughter Recalls the Last Time She Saw Him Before His Death",
-      "sourceUrl": "https://www.usmagazine.com/sports/news/claude-lemieuxs-daughter-recalls-the-last-time-she-saw-him/",
+      "title": "Kelsey Grammer Reacts to Backlash for Saying Struggling Americans Should 'Move'",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/kelsey-grammer-reacts-to-backlash-over-job-comments/",
       "sourceName": "usmagazine.com"
     }
   ]
