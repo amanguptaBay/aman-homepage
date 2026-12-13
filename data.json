@@ -1,5 +1,5 @@
 {
-  "dateLabel": "12 12 2026",
+  "dateLabel": "13 12 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
@@ -7,9 +7,33 @@
     "price": 687.34,
     "change": 36.17,
     "changePercent": 5.5546,
-    "fetchedAt": "2026-12-12T03:50:45.144208+00:00"
+    "fetchedAt": "2026-12-13T02:28:49.423320+00:00"
   },
   "stories": [
+    {
+      "category": "business",
+      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+      "sourceUrl": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+      "sourceName": "cnbc.com"
+    },
+    {
+      "category": "business",
+      "title": "Trump signs funding bill to avoid government shutdown",
+      "sourceUrl": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+      "sourceName": "cnbc.com"
+    },
+    {
+      "category": "business",
+      "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+      "sourceUrl": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+      "sourceName": "cnbc.com"
+    },
+    {
+      "category": "business",
+      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "sourceUrl": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "sourceName": "cnbc.com"
+    },
     {
       "category": "business",
       "title": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
@@ -17,117 +41,93 @@
       "sourceName": "cnbc.com"
     },
     {
-      "category": "business",
-      "title": "Senate passes funding bill, averting government shutdown with hours to spare",
-      "sourceUrl": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-      "sourceName": "cnbc.com"
-    },
-    {
-      "category": "business",
-      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-      "sourceUrl": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-      "sourceName": "cnbc.com"
-    },
-    {
-      "category": "business",
-      "title": "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
-      "sourceUrl": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
-      "sourceName": "cnbc.com"
-    },
-    {
-      "category": "business",
-      "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-      "sourceUrl": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-      "sourceName": "cnbc.com"
-    },
-    {
       "category": "tech",
-      "title": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-      "sourceUrl": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "sourceUrl": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Matic is making a robot with arms",
-      "sourceUrl": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+      "title": "OpenAI\u2019s new water and power numbers are missing the big picture",
+      "sourceUrl": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "The Verge\u2019s 2026 holiday gift guide",
-      "sourceUrl": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "title": "Ledger tells Taproot users to move funds",
+      "sourceUrl": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-      "sourceUrl": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "sourceUrl": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
       "sourceName": "theverge.com"
     },
     {
       "category": "nyc",
-      "title": "Brooklyn judge delays hearing for girl charged in connection with Jie Cai Liang's death",
-      "sourceUrl": "https://gothamist.com/news/brooklyn-judge-delays-hearing-for-girl-charged-in-connection-with-jie-cai-liangs-death",
+      "title": "Thousands of Asian New Yorkers attend rallies and vigils for slain chef Jie Cai Liang",
+      "sourceUrl": "https://gothamist.com/news/thousands-of-asian-new-yorkers-attend-rallies-and-vigils-for-slain-chef-jie-cai-liang",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "NY bill would let Equinox, other high-end health clubs charge more for membership",
-      "sourceUrl": "https://gothamist.com/news/ny-bill-would-let-equinox-other-high-end-health-clubs-charge-more-for-membership",
+      "title": "Man entered Brooklyn Tech and forcefully touched 2 students, police say",
+      "sourceUrl": "https://gothamist.com/news/man-entered-brooklyn-tech-and-forcefully-touched-2-students-police-say",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "We hardly knew Z: MTA announces big changes to J train service",
-      "sourceUrl": "https://gothamist.com/news/we-hardly-knew-z-mta-announces-big-changes-to-j-train-service",
+      "title": "Fight over North NJ airport expansion heats up as environmentalists sound alarm",
+      "sourceUrl": "https://gothamist.com/news/fight-over-north-nj-airport-expansion-heats-up-as-environmentalists-sound-alarm",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Subway meltdowns and crime concerns put a sour cap on 2026 for the MTA",
-      "sourceUrl": "https://gothamist.com/news/subway-meltdowns-and-crime-concerns-put-a-sour-cap-on-2026-for-the-mta",
+      "title": "Luigi Mangione should get life sentence for crime akin to 'terrorism,' prosecutors say",
+      "sourceUrl": "https://gothamist.com/news/luigi-mangione-should-get-life-sentence-for-crime-akin-to-terrorism-prosecutors-say",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Early Addition: Birkenstock stock rocked",
-      "sourceUrl": "https://gothamist.com/news/early-addition-birkenstock-stock-rocked",
+      "title": "NY plans to put body cameras on forest rangers. But do they need them?",
+      "sourceUrl": "https://gothamist.com/news/ny-plans-to-put-body-cameras-on-forest-rangers-but-do-they-need-them",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "'Gossip Girl' Author Announces New Book Sequel About 40-Year-Old Blair",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/gossip-girl-author-announces-new-book-on-40-year-old-blair/",
+      "title": "Backstreet Boys' AJ McLean Reveals New Year's Resolution: 'Promise to Myself'",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/backstreet-boys-aj-mclean-reveals-new-years-resolution/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Doctor Killed by Patient in Murder-Suicide After Refusing to Prescribe Meds",
-      "sourceUrl": "https://www.usmagazine.com/crime-news/news/doctor-killed-by-patient-after-refusing-to-prescribe-meds/",
+      "title": "Why Rosie O\u2019Donnell Returned to U.S. After Ireland Move",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/rosie-odonnell-returns-to-u-s-after-ireland-move/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Cher\u2019s Son Elijah Blue Allman\u2019s Conservatorship Battle: What to Know",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/chers-conservatorship-request-over-son-elijah-explained/",
+      "title": "17 Loose, Relaxed Jeans Tyles for Women 40+ That Won't Gap at the Waist",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/loose-fitting-jeans-for-women-over-40/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "J.K. Rowling Seemingly Pulls Out of 'Harry Potter' TV Premiere",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/j-k-rowling-seemingly-pulls-out-of-harry-potter-tv-premiere/",
+      "title": "RHOSLC\u2019s Mary Cosby Tearfully Recalls How She Learned Son Robert Jr. Died",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/rhoslcs-mary-cosby-recalls-how-she-learned-son-died/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Kelsey Grammer Reacts to Backlash for Saying Struggling Americans Should 'Move'",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/kelsey-grammer-reacts-to-backlash-over-job-comments/",
+      "title": "Sydney Sweeney Celebrates Hanukkah With Boyfriend Scooter Braun",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/sydney-sweeney-celebrates-hanukkah-2026-with-scooter-braun/",
       "sourceName": "usmagazine.com"
     }
   ]
