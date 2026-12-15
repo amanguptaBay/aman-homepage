@@ -1,133 +1,133 @@
 {
-  "dateLabel": "14 12 2026",
+  "dateLabel": "15 12 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
     "currency": "USD",
-    "price": 687.34,
-    "change": 36.17,
-    "changePercent": 5.5546,
-    "fetchedAt": "2026-12-14T02:14:58.572603+00:00"
+    "price": 659.14,
+    "change": 9.8,
+    "changePercent": 1.5092,
+    "fetchedAt": "2026-12-15T08:06:24.072907+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "South Korea\u2019s president tells CNBC now may be the \u2018cheapest time\u2019 to buy the country\u2019s stocks",
-      "sourceUrl": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+      "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+      "sourceUrl": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-      "sourceUrl": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+      "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+      "sourceUrl": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
-      "sourceUrl": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
+      "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+      "sourceUrl": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
-      "sourceUrl": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+      "title": "Treasury yields steady as traders brace for wholesale inflation data",
+      "sourceUrl": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-      "sourceUrl": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+      "sourceUrl": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "tech",
-      "title": "Justice made more music for GTA VI than the rest of their albums combined",
-      "sourceUrl": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+      "sourceUrl": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Nintendo\u2019s Switch 2 Sports Resort bundle is $30 off for the holidays",
-      "sourceUrl": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+      "title": "Kodiak launches daily driverless freight runs in Texas",
+      "sourceUrl": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "My favorite albums of 2026",
-      "sourceUrl": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+      "title": "The EPA is about to pull the plug on 30 years of environmental records",
+      "sourceUrl": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Sega wants players to vote on what franchise to bring back in 2027",
-      "sourceUrl": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+      "title": "One label is about to change how you shop online",
+      "sourceUrl": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Boox\u2019s Picco takes the tiny e-reader crown",
-      "sourceUrl": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
       "sourceName": "theverge.com"
     },
     {
       "category": "nyc",
-      "title": "What PATH, NJ Transit, LIRR, Amtrak riders should know for Monday, after weekend meltdowns",
-      "sourceUrl": "https://gothamist.com/news/what-path-nj-transit-lirr-amtrak-riders-should-know-for-monday-after-weekend-meltdowns",
+      "title": "MTA to start signal upgrades on subway\u2019s lettered lines, uncork fussy transit bottleneck",
+      "sourceUrl": "https://gothamist.com/news/mta-to-start-signal-upgrades-on-subways-lettered-lines-uncork-fussy-transit-bottleneck",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Wild wind and soggy streets could come for NYC Monday",
-      "sourceUrl": "https://gothamist.com/news/wild-wind-and-soggy-streets-could-come-for-nyc-monday",
+      "title": "PATH still warns delays, disruptions possible for Monday evening commute",
+      "sourceUrl": "https://gothamist.com/news/path-still-warns-delays-disruptions-possible-for-monday-evening-commute",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Family of slain Brooklyn chef Jie Cai Liang arrives in NYC ahead of Friday funeral",
-      "sourceUrl": "https://gothamist.com/news/family-of-slain-brooklyn-chef-jie-cai-liang-arrives-in-nyc-ahead-of-friday-funeral",
+      "title": "2nd man dies in same Rikers facility in less than 24 hours",
+      "sourceUrl": "https://gothamist.com/news/2nd-man-dies-in-same-rikers-facility-in-less-than-24-hours",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "A 41-year-old man dies in cell on Rikers as NYC Correction death toll reaches 12 in 2026",
-      "sourceUrl": "https://gothamist.com/news/a-41-year-old-man-dies-in-cell-on-rikers-as-nyc-correction-death-toll-reaches-12-in-2026",
+      "title": "A meetup of North Face devotees in Times Square is a blaze of colorful winter gear",
+      "sourceUrl": "https://gothamist.com/arts-entertainment/a-meetup-of-north-face-devotees-in-times-square-is-a-blaze-of-colorful-winter-gear",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "PATH service resumes as signal issues disrupt weekend travel",
-      "sourceUrl": "https://gothamist.com/news/path-trains-running-on-a-modified-schedule-after-signal-issues-disrupted-weekend-travel",
+      "title": "17-year-old to face adult charges in Liang killing, as all defendants remain in custody",
+      "sourceUrl": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "The Six Million Dollar Man and The Fall Guy\u2019s Lee Majors Dead at Age 87",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/pictures/celebrity-deaths-of-2026-grateful-deads-bob-weir-and-more-stars-we-lost/",
+      "title": "Who Killed Man Found Headless, Handless in 1970? Inside Cold Case Investigation",
+      "sourceUrl": "https://www.usmagazine.com/crime-news/news/inside-new-york-cold-case-of-man-found-without-head-or-hands/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Taylor Swift Appears to Skip Chiefs Game in Cincinnati on Her 37th Birthday",
-      "sourceUrl": "https://www.usmagazine.com/sports/news/is-taylor-swift-at-chiefs-game-against-cincinnati-bengals/",
+      "title": "What Happened to JonBenet Ramsey? Inside the Tragic Unsolved Murder Case",
+      "sourceUrl": "https://www.usmagazine.com/crime-news/news/what-happened-to-jonbenet-ramsey-inside-unsolved-case/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Journey Drummer Deen Castronovo Dead at 62 After Quitting Band Mid-Tour",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/journey-drummer-deen-castronovo-exits-band-mid-tour/",
+      "title": "Not a Dress Person? Julianne Moore\u2019s Festive Set Is Just as Chic",
+      "sourceUrl": "https://www.usmagazine.com/stylish/news/julianne-moore-festive-red-set-look-for-less/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Erin Andrews' Coat Draws Carmela Soprano Comparisons During Chiefs Game",
-      "sourceUrl": "https://www.usmagazine.com/stylish/news/erin-andrews-faux-fur-coat-at-game-draws-sopranos-comparison/",
+      "title": "Man Accused of Killing Pregnant Mom and Her 2-Year-Old Turns Himself in: Cops",
+      "sourceUrl": "https://www.usmagazine.com/crime-news/news/man-killed-pregnant-mom-and-child-turned-himself-in-police/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Teddi Mellencamp Shares Intense Before-and-After Pics of Chemo Hair Growth",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/teddi-mellencamp-shares-pics-of-chemo-hair-growth-amid-cancer/",
+      "title": "49ers QB Brock Purdy Spills Dramatic Details About Wife Jenna Giving Birth",
+      "sourceUrl": "https://www.usmagazine.com/sports/news/brock-purdy-spills-dramatic-details-from-daughters-birth/",
       "sourceName": "usmagazine.com"
     }
   ]
