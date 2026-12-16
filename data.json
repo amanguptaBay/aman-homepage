@@ -4,130 +4,130 @@
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
     "currency": "USD",
-    "price": 657.72,
-    "change": -29.62,
-    "changePercent": -4.3094,
-    "fetchedAt": "2026-12-16T04:53:34.972611+00:00"
+    "price": 678.21,
+    "change": 19.07,
+    "changePercent": 2.8932,
+    "fetchedAt": "2026-12-16T20:05:24.474261+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
-      "sourceUrl": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+      "sourceUrl": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-      "sourceUrl": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+      "title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "sourceUrl": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-      "sourceUrl": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+      "title": "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
+      "sourceUrl": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-      "sourceUrl": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+      "sourceUrl": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
-      "sourceUrl": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
+      "title": "Options Action: A massive trade just happened in Anthropic",
+      "sourceUrl": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "tech",
-      "title": "Sky blue is the future of LG\u2019s RGB LED TVs",
-      "sourceUrl": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+      "sourceUrl": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Gemini\u2019s computer use is now free on Mac",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "title": "I tested several cases for the Switch 2 and these are the best",
+      "sourceUrl": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "sourceUrl": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "title": "You can talk to Muse on Meta\u2019s AI smart glasses now",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Skylight\u2019s latest smart calendars have returned to their best price of the year",
-      "sourceUrl": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "sourceUrl": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
-      "sourceUrl": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
+      "title": "Even Apple can\u2019t make \u2018health age\u2019 a good idea",
+      "sourceUrl": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
       "sourceName": "theverge.com"
     },
     {
       "category": "nyc",
-      "title": "6 workers fired after fatal LaGuardia Airport crash, feds say",
-      "sourceUrl": "https://gothamist.com/news/6-workers-fired-after-deadly-laguardia-airport-crash-feds-say",
+      "title": "'A new address' won't fix NYC's jails, Rikers' manager warns in first progress report",
+      "sourceUrl": "https://gothamist.com/news/first-rikers-remediation-report-says-just-closing-island-systemic-problems",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Man shot dead in Flushing by licensed gun owner, NYPD says. Queens DA weighing charges.",
-      "sourceUrl": "https://gothamist.com/news/man-shot-dead-in-flushing-by-licensed-gun-owner-nypd-says-queens-da-weighing-charges",
+      "title": "Mamdani and schools chancellor announce their vision for improving NY public schools",
+      "sourceUrl": "https://gothamist.com/news/mamdani-and-schools-chancellor-announce-their-vision-for-improving-ny-public-schools",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Hindu temple in Jersey City gets 60-day reprieve from eviction",
-      "sourceUrl": "https://gothamist.com/news/jersey-city-threatens-to-cut-ties-with-bank-if-hindu-temple-is-evicted-tuesday",
+      "title": "NYC faces period of economic volatility, recessionary fears, report says",
+      "sourceUrl": "https://gothamist.com/news/nyc-faces-period-of-economic-volatility-recessionary-fears-report-says",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Inspections show no wheelchair access, cramped beds inside NYC homeless shelters",
-      "sourceUrl": "https://gothamist.com/news/inspections-show-no-wheelchair-access-cramped-beds-inside-nyc-homeless-shelters",
+      "title": "Early Addition: A livestreamer is catching alleged predators and passing them off to the NYPD",
+      "sourceUrl": "https://gothamist.com/news/early-addition-a-livestreamer-is-catching-alleged-predators-and-passing-them-off-to-the-nypd",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "MTA expands plan for new subway gates after video shows Liang murder suspects skipped fare",
-      "sourceUrl": "https://gothamist.com/news/mta-expedites-new-subway-gates-after-video-shows-liang-murder-suspects-skipped-fare",
+      "title": "Woman who NYPD says killed son, attempted suicide dies in DOC custody",
+      "sourceUrl": "https://gothamist.com/news/woman-who-nypd-says-killed-son-attempted-suicide-dies-in-doc-custody",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "Jacob Roloff Reacts to Portion of Roloff Farms Being Sold for $2.45 Million",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/jacob-roloff-reacts-to-portion-of-roloff-farms-being-sold/",
+      "title": "Pedro Pascal, Sombr, Jamie Foxx and More!",
+      "sourceUrl": "https://www.usmagazine.com/hot-pics/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Dallas Cowboys Cheerleaders Breakout Star Faith Ward Addresses Dating Life",
-      "sourceUrl": "https://www.usmagazine.com/sports/news/dallas-cowboys-cheerleader-faith-ward-addresses-dating-life/",
+      "title": "Stars Share the Personal Stories Behind the Causes Closest to Their Hearts",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/olivia-munn-carson-daly-and-more-stars-who-give-back/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "'Pride and Prejudice' Star Thanks Fans After She Stands Up to Megyn Kelly",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/pride-and-prejudice-actress-thanks-fans-after-megyn-kelly-drama/",
+      "title": "'High Potential' Season 3 Trailer Confirms [Spoiler]'s Death After Cast Exit",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/high-potential-season-3-promo-shows-death-after-steve-howey-exit/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Which 'Million Dollar Nannies' Stars Are, Aren't Returning After Cast Change?",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/which-million-dollar-nannies-stars-are-arent-returning-for-season-2/",
+      "title": "Erin Andrews on Surviving Cancer, Navigating IVF and the Power of Giving Back",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/erin-andrews-talks-ivf-heartbreak-cancer-and-giving-back/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Brooke Shields\u2019 Husband Chris Henchy\u2019s Mugshot, Arrest Details Revealed",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/brooke-shields-husband-chris-henchys-mugshot-arrest-details/",
+      "title": "Stubborn Wrinkles? This \u2018Botox in a Jar\u2019 Cream Can Improve Skin Texture in 28 Days",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/parallel-health-blue-biotic-peptide-cream/",
       "sourceName": "usmagazine.com"
     }
   ]
