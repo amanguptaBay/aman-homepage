@@ -1,133 +1,133 @@
 {
-  "dateLabel": "16 12 2026",
+  "dateLabel": "17 12 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
     "currency": "USD",
-    "price": 678.21,
-    "change": 19.07,
-    "changePercent": 2.8932,
-    "fetchedAt": "2026-12-16T20:05:24.474261+00:00"
+    "price": 706.14,
+    "change": 48.42,
+    "changePercent": 7.3618,
+    "fetchedAt": "2026-12-17T16:59:41.467645+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
-      "sourceUrl": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+      "title": "House votes to override Trump veto of Epstein files bill",
+      "sourceUrl": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
-      "sourceUrl": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+      "sourceUrl": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
-      "sourceUrl": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "sourceUrl": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-      "sourceUrl": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+      "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "sourceUrl": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Options Action: A massive trade just happened in Anthropic",
-      "sourceUrl": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
+      "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+      "sourceUrl": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "tech",
-      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
-      "sourceUrl": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+      "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
+      "sourceUrl": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "I tested several cases for the Switch 2 and these are the best",
-      "sourceUrl": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+      "title": "The Halide camera app is now faster at capturing photos",
+      "sourceUrl": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "You can talk to Muse on Meta\u2019s AI smart glasses now",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
+      "sourceUrl": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "sourceUrl": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "title": "Signal\u2019s Meredith Whittaker warns AI could end private messaging within two years",
+      "sourceUrl": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Even Apple can\u2019t make \u2018health age\u2019 a good idea",
-      "sourceUrl": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+      "title": "GTA VI had the biggest game launch in US history",
+      "sourceUrl": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
       "sourceName": "theverge.com"
     },
     {
       "category": "nyc",
-      "title": "'A new address' won't fix NYC's jails, Rikers' manager warns in first progress report",
-      "sourceUrl": "https://gothamist.com/news/first-rikers-remediation-report-says-just-closing-island-systemic-problems",
+      "title": "An elite NYC Santa on wish lists, puppies and Ubering around town in the suit",
+      "sourceUrl": "https://gothamist.com/arts-entertainment/an-elite-nyc-santa-on-wish-lists-puppies-and-ubering-around-town-in-the-suit",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Mamdani and schools chancellor announce their vision for improving NY public schools",
-      "sourceUrl": "https://gothamist.com/news/mamdani-and-schools-chancellor-announce-their-vision-for-improving-ny-public-schools",
+      "title": "NYC juvenile detention leader stepping down after child's death in custody",
+      "sourceUrl": "https://gothamist.com/news/nyc-juvenile-detention-leader-stepping-down-after-childs-death-in-custody",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "NYC faces period of economic volatility, recessionary fears, report says",
-      "sourceUrl": "https://gothamist.com/news/nyc-faces-period-of-economic-volatility-recessionary-fears-report-says",
+      "title": "Early Addition: Inside an NYC building that gets 1,000 packages a day during December",
+      "sourceUrl": "https://gothamist.com/news/early-addition-inside-an-nyc-building-that-gets-1000-packages-a-day-during-december",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Early Addition: A livestreamer is catching alleged predators and passing them off to the NYPD",
-      "sourceUrl": "https://gothamist.com/news/early-addition-a-livestreamer-is-catching-alleged-predators-and-passing-them-off-to-the-nypd",
+      "title": "A Manhattan neurologist faces additional sexual abuse claims after October arrest, DA says",
+      "sourceUrl": "https://gothamist.com/news/a-manhattan-neurologist-faces-additional-sexual-abuse-claims-after-october-arrest-da-says",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Woman who NYPD says killed son, attempted suicide dies in DOC custody",
-      "sourceUrl": "https://gothamist.com/news/woman-who-nypd-says-killed-son-attempted-suicide-dies-in-doc-custody",
+      "title": "Organized labor is a big winner as NYC advances delivery bill over Amazon\u2019s objections",
+      "sourceUrl": "https://gothamist.com/news/organized-labor-is-a-big-winner-as-nyc-advances-delivery-bill-over-amazons-objections",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "Pedro Pascal, Sombr, Jamie Foxx and More!",
-      "sourceUrl": "https://www.usmagazine.com/hot-pics/",
+      "title": "Lizzo, John Legend, Dwayne Johnson and More!",
+      "sourceUrl": "https://www.usmagazine.com/hot-pics-3/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Stars Share the Personal Stories Behind the Causes Closest to Their Hearts",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/olivia-munn-carson-daly-and-more-stars-who-give-back/",
+      "title": "Bye, Puffers! Taylor Swift's Sleek Coat Style Is the Perfect Alternative",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/taylor-swift-black-coat-look-for-less/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "'High Potential' Season 3 Trailer Confirms [Spoiler]'s Death After Cast Exit",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/high-potential-season-3-promo-shows-death-after-steve-howey-exit/",
+      "title": "Welcome to Plathville's Lydia Plath Gets Candid About Holidays After Miscarriage",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-moms/news/lydia-plath-gets-candid-about-holiday-season-after-miscarriage/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Erin Andrews on Surviving Cancer, Navigating IVF and the Power of Giving Back",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/erin-andrews-talks-ivf-heartbreak-cancer-and-giving-back/",
+      "title": "17+ Sherpa Jackets That Look Like They're From a Boutique, Per Shoppers",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/trendy-shopper-loved-sherpa-jackets-amazon/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Stubborn Wrinkles? This \u2018Botox in a Jar\u2019 Cream Can Improve Skin Texture in 28 Days",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/parallel-health-blue-biotic-peptide-cream/",
+      "title": "Jimmy Kimmel Mockingly Thanks Donald Trump for His Show's Renewal Through 2028",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/jimmy-kimmel-mockingly-thanks-donald-trump-for-show-renewal/",
       "sourceName": "usmagazine.com"
     }
   ]
