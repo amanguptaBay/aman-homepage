@@ -1,133 +1,133 @@
 {
-  "dateLabel": "18 12 2026",
+  "dateLabel": "19 12 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
     "currency": "USD",
-    "price": 712.49,
-    "change": 34.58,
-    "changePercent": 5.101,
-    "fetchedAt": "2026-12-18T16:32:15.714966+00:00"
+    "price": 712.46,
+    "change": 34.55,
+    "changePercent": 5.0965,
+    "fetchedAt": "2026-12-19T15:38:25.553855+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-      "sourceUrl": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "sourceUrl": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
-      "sourceUrl": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here\u2019s what may be on the table",
+      "sourceUrl": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "sourceUrl": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+      "sourceUrl": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "sourceUrl": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+      "sourceUrl": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Google launches Gemini Helium AI model that can cut coding costs",
-      "sourceUrl": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+      "sourceUrl": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "tech",
-      "title": "Amazon\u2019s latest streaming sticks are over 50 percent off right now",
-      "sourceUrl": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+      "title": "The Verge\u2019s 2026 holiday gift guide for kids",
+      "sourceUrl": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "007 First Light is getting a sequel",
-      "sourceUrl": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+      "title": "The year AI got better, and the backlash got worse",
+      "sourceUrl": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "The Snap Specs are a disaster",
-      "sourceUrl": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+      "title": "Of course AI can\u2019t make GTA VI",
+      "sourceUrl": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "The first live-action Zelda movie footage is coming next week",
-      "sourceUrl": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "sourceUrl": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-      "sourceUrl": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "title": "Our favorite Installer things of 2026",
+      "sourceUrl": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
       "sourceName": "theverge.com"
     },
     {
       "category": "nyc",
-      "title": "Early Addition: Sometimes a goalie has to whack someone in the neck",
-      "sourceUrl": "https://gothamist.com/news/early-addition-sometimes-a-goalie-has-to-slash-someone-in-the-neck",
+      "title": "St. John\u2019s Episcopal staff in Far Rockaway call for CEO's ouster amid research scandal",
+      "sourceUrl": "https://gothamist.com/news/st-johns-episcopal-staff-in-far-rockaway-call-for-ceos-ouster-amid-research-scandal",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "NYPD searches for the driver in fatal hit-and-run crash in Manhattan",
-      "sourceUrl": "https://gothamist.com/news/nypd-searches-for-the-driver-in-fatal-hit-and-run-crash-in-manhattan",
+      "title": "Man fatally stabbed after dispute aboard Q44 bus in Queens, NYPD says",
+      "sourceUrl": "https://gothamist.com/news/q",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Bronx man found dead in a shopping cart was murdered, police say",
-      "sourceUrl": "https://gothamist.com/news/bronx-man-found-dead-in-a-shopping-cart-was-murdered-police-say",
+      "title": "NYC's new subway gates to cost way more than similar ones in California",
+      "sourceUrl": "https://gothamist.com/news/nycs-new-subway-gates-to-cost-way-more-than-similar-ones-in-california",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "NYC mourns: Funeral services begin for Chinese chef beaten on Brooklyn subway platform",
-      "sourceUrl": "https://gothamist.com/news/nyc-mourns-funeral-services-begin-for-chinese-chef-beaten-on-brooklyn-subway-platform",
+      "title": "A New Year\u2019s Eve ball spent much of the year in Ohio. It\u2019s back in NYC, ready to shine.",
+      "sourceUrl": "https://gothamist.com/arts-entertainment/a-new-years-eve-ball-spent-much-of-the-year-in-ohio-its-back-in-nyc-ready-to-shine",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Judge could sentence Luigi Mangione to life in prison for killing UnitedHealthcare CEO",
-      "sourceUrl": "https://gothamist.com/news/judge-could-sentence-luigi-mangione-to-life-in-prison-for-killing-unitedhealthcare-ceo",
+      "title": "Hundreds of NYC schools to see budget cuts tied to enrollment, Mamdani administration says",
+      "sourceUrl": "https://gothamist.com/news/hundreds-of-nyc-schools-to-see-budget-cuts-tied-to-enrollment-mamdani-administration-says",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "Meghan Markle's Exact Slip-on Shoes Are a Chic Boot Alternative \u2014 Under $100!",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/meghan-markle-rothys-flats-amazon/",
+      "title": "Amazon's Super Saturday Sale Is Live! Shop 27+ Best Last-Minute Gifts",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/amazon-super-saturday-sale-last-minute-gifts/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Joy Behar Announces Step Back From 'The View' After Dislocating Shoulder",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/why-joy-behar-is-taking-time-off-from-the-view/",
+      "title": "Even Amal Clooney Is Wearing This Luxe-Looking Alternative to Puffer Coats",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/amal-clooney-brown-coat-look-for-less/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Amazon's Super Saturday Sale Is Coming Back for 2026! Here's What We Know",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/customers-most-loved-pieces-deals-amazon/",
+      "title": "Ryan Seacrest, 51, Shows Off His Chiseled Physique in Sizzling Snaps",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-body/news/ryan-seacrest-shows-off-chiseled-physique-in-sizzling-snaps/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Celebrity Weddings of 2026: Jennette McCurdy and More Stars Who Married",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/pictures/celebrity-weddings-of-2026-stars-who-got-married-this-year/",
+      "title": "Katherine Heigl Shares Rare Glimpse Into Family Life With Video of Her Son",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/katherine-heigl-shares-rare-video-with-son-joshua-jr/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Jennette McCurdy Quietly Marries Longtime Partner Ari Katcher: Reports",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/jennette-mccurdy-quietly-marries-ari-katcher-reports/",
+      "title": "\u2018Scrubs\u2019 Producer Eric Weinberg Found Guilty in Rape and Sexual Assault Trial",
+      "sourceUrl": "https://www.usmagazine.com/crime-news/news/scrubs-producer-eric-weinberg-found-guilty-in-rape-trial/",
       "sourceName": "usmagazine.com"
     }
   ]
