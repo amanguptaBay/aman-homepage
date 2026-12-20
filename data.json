@@ -1,5 +1,5 @@
 {
-  "dateLabel": "19 12 2026",
+  "dateLabel": "20 12 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
@@ -7,38 +7,62 @@
     "price": 712.46,
     "change": 34.55,
     "changePercent": 5.0965,
-    "fetchedAt": "2026-12-19T15:38:25.553855+00:00"
+    "fetchedAt": "2026-12-20T15:54:05.067332+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "sourceUrl": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
+      "sourceUrl": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here\u2019s what may be on the table",
-      "sourceUrl": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+      "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+      "sourceUrl": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
-      "sourceUrl": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+      "title": "Running shoes are booming. Wall Street isn't sold",
+      "sourceUrl": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-      "sourceUrl": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+      "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+      "sourceUrl": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-      "sourceUrl": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+      "title": "New Berkshire buys push its Delta stake above 10%",
+      "sourceUrl": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
       "sourceName": "cnbc.com"
+    },
+    {
+      "category": "tech",
+      "title": "Sonos\u2019 original Ace headphones are a great buy at $120 off",
+      "sourceUrl": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "sourceName": "theverge.com"
+    },
+    {
+      "category": "tech",
+      "title": "The US is supercharging car dependency",
+      "sourceUrl": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "sourceName": "theverge.com"
+    },
+    {
+      "category": "tech",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "sourceName": "theverge.com"
+    },
+    {
+      "category": "tech",
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "sourceUrl": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "sourceName": "theverge.com"
     },
     {
       "category": "tech",
@@ -47,87 +71,63 @@
       "sourceName": "theverge.com"
     },
     {
-      "category": "tech",
-      "title": "The year AI got better, and the backlash got worse",
-      "sourceUrl": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "sourceName": "theverge.com"
-    },
-    {
-      "category": "tech",
-      "title": "Of course AI can\u2019t make GTA VI",
-      "sourceUrl": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "sourceName": "theverge.com"
-    },
-    {
-      "category": "tech",
-      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-      "sourceUrl": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-      "sourceName": "theverge.com"
-    },
-    {
-      "category": "tech",
-      "title": "Our favorite Installer things of 2026",
-      "sourceUrl": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "sourceName": "theverge.com"
-    },
-    {
       "category": "nyc",
-      "title": "St. John\u2019s Episcopal staff in Far Rockaway call for CEO's ouster amid research scandal",
-      "sourceUrl": "https://gothamist.com/news/st-johns-episcopal-staff-in-far-rockaway-call-for-ceos-ouster-amid-research-scandal",
+      "title": "How should NYC prep for an artificial intelligence boom or bust?",
+      "sourceUrl": "https://gothamist.com/news/how-should-nyc-prep-for-an-artificial-intelligence-boom-or-bust",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Man fatally stabbed after dispute aboard Q44 bus in Queens, NYPD says",
-      "sourceUrl": "https://gothamist.com/news/q",
+      "title": "NY Gov. Hochul vetoes balcony solar and surveillance pricing bills",
+      "sourceUrl": "https://gothamist.com/news/ny-gov-hochul-vetoes-balcony-solar-and-surveillance-pricing-bills",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "NYC's new subway gates to cost way more than similar ones in California",
-      "sourceUrl": "https://gothamist.com/news/nycs-new-subway-gates-to-cost-way-more-than-similar-ones-in-california",
+      "title": "Trump admin says its Penn Station overhaul could snarl subways and trains for years",
+      "sourceUrl": "https://gothamist.com/news/trump-admin-says-its-penn-station-overhaul-could-snarl-subways-and-trains-for-years",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "A New Year\u2019s Eve ball spent much of the year in Ohio. It\u2019s back in NYC, ready to shine.",
-      "sourceUrl": "https://gothamist.com/arts-entertainment/a-new-years-eve-ball-spent-much-of-the-year-in-ohio-its-back-in-nyc-ready-to-shine",
+      "title": "Power back on in Sunset Park after sinkhole, but water still not fully restored",
+      "sourceUrl": "https://gothamist.com/news/power-back-on-in-sunset-park-after-sinkhole-but-water-still-not-fully-restored",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Hundreds of NYC schools to see budget cuts tied to enrollment, Mamdani administration says",
-      "sourceUrl": "https://gothamist.com/news/hundreds-of-nyc-schools-to-see-budget-cuts-tied-to-enrollment-mamdani-administration-says",
+      "title": "Christmas starts now in NYC movie theaters",
+      "sourceUrl": "https://gothamist.com/arts-entertainment/christmas-starts-now-in-nyc-movie-theaters",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "Amazon's Super Saturday Sale Is Live! Shop 27+ Best Last-Minute Gifts",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/amazon-super-saturday-sale-last-minute-gifts/",
+      "title": "Surprise! Amazon's Super Sunday Sale Has Deals on Kate Spade, Nike and Shark",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/amazon-super-sunday-sale-last-minute-gifts/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Even Amal Clooney Is Wearing This Luxe-Looking Alternative to Puffer Coats",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/amal-clooney-brown-coat-look-for-less/",
+      "title": "Kyle Richards Said This Amazon Sweater Is a 'Cute Basic' That 'We All Need'",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/kyle-richards-ykr-creamy-sweater-amazon/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Ryan Seacrest, 51, Shows Off His Chiseled Physique in Sizzling Snaps",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-body/news/ryan-seacrest-shows-off-chiseled-physique-in-sizzling-snaps/",
+      "title": "Timothee Chalamet Mocks Opera Controversy, Drops F-Bomb on 'SNL'",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/timothee-chalamet-mocks-ballet-drama-drops-f-bomb-on-snl/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Katherine Heigl Shares Rare Glimpse Into Family Life With Video of Her Son",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/katherine-heigl-shares-rare-video-with-son-joshua-jr/",
+      "title": "Celine Dion Shares Rare Family Photo With 3 Sons in Honor of Late Husband",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-moms/news/celine-dion-shares-rare-family-photo-with-3-sons/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "\u2018Scrubs\u2019 Producer Eric Weinberg Found Guilty in Rape and Sexual Assault Trial",
-      "sourceUrl": "https://www.usmagazine.com/crime-news/news/scrubs-producer-eric-weinberg-found-guilty-in-rape-trial/",
+      "title": "Alyssa Milano Shares 'No Makeup, No Filter' Selfie for 54th Birthday",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-body/news/alyssa-milano-shares-no-makeup-no-filter-selfie/",
       "sourceName": "usmagazine.com"
     }
   ]
