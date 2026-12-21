@@ -1,133 +1,133 @@
 {
-  "dateLabel": "20 12 2026",
+  "dateLabel": "21 12 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
     "currency": "USD",
-    "price": 712.46,
-    "change": 34.55,
-    "changePercent": 5.0965,
-    "fetchedAt": "2026-12-20T15:54:05.067332+00:00"
+    "price": 722.12,
+    "change": 18.32,
+    "changePercent": 2.603,
+    "fetchedAt": "2026-12-21T19:59:18.994146+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
-      "sourceUrl": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+      "sourceUrl": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-      "sourceUrl": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+      "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+      "sourceUrl": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Running shoes are booming. Wall Street isn't sold",
-      "sourceUrl": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+      "title": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
+      "sourceUrl": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-      "sourceUrl": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+      "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+      "sourceUrl": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "New Berkshire buys push its Delta stake above 10%",
-      "sourceUrl": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+      "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+      "sourceUrl": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "tech",
-      "title": "Sonos\u2019 original Ace headphones are a great buy at $120 off",
-      "sourceUrl": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "The US is supercharging car dependency",
-      "sourceUrl": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+      "sourceUrl": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "title": "Coinbase customers\u2019 identity verification data was exposed in a data breach",
+      "sourceUrl": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "sourceUrl": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+      "sourceUrl": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "The Verge\u2019s 2026 holiday gift guide for kids",
-      "sourceUrl": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "title": "The AirPods Max 2 are still down to their lowest price",
+      "sourceUrl": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
       "sourceName": "theverge.com"
     },
     {
       "category": "nyc",
-      "title": "How should NYC prep for an artificial intelligence boom or bust?",
-      "sourceUrl": "https://gothamist.com/news/how-should-nyc-prep-for-an-artificial-intelligence-boom-or-bust",
+      "title": "Queens man kidnapped 4 boys and tried to hold them for ransom in Rockaway, NYPD says",
+      "sourceUrl": "https://gothamist.com/news/queens-man-kidnapped-4-boys-and-tried-to-hold-them-for-ransom-in-rockaway-nypd-says",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "NY Gov. Hochul vetoes balcony solar and surveillance pricing bills",
-      "sourceUrl": "https://gothamist.com/news/ny-gov-hochul-vetoes-balcony-solar-and-surveillance-pricing-bills",
+      "title": "Gov. Sherrill opts NJ into Trump scholarship program critics deride as 'vouchers'",
+      "sourceUrl": "https://gothamist.com/news/gov-sherrill-opts-nj-into-trump-scholarship-program-critics-deride-as-vouchers",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Trump admin says its Penn Station overhaul could snarl subways and trains for years",
-      "sourceUrl": "https://gothamist.com/news/trump-admin-says-its-penn-station-overhaul-could-snarl-subways-and-trains-for-years",
+      "title": "NYC can build 82K new homes with this one trick, Council says",
+      "sourceUrl": "https://gothamist.com/news/nyc-can-build-82k-new-homes-with-this-one-trick-council-says",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Power back on in Sunset Park after sinkhole, but water still not fully restored",
-      "sourceUrl": "https://gothamist.com/news/power-back-on-in-sunset-park-after-sinkhole-but-water-still-not-fully-restored",
+      "title": "Early Addition: Guess what's in parents' travel mugs at their kids' soccer games?",
+      "sourceUrl": "https://gothamist.com/news/early-addition-guess-whats-in-parents-travel-mugs-at-their-kids-soccer-games",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Christmas starts now in NYC movie theaters",
-      "sourceUrl": "https://gothamist.com/arts-entertainment/christmas-starts-now-in-nyc-movie-theaters",
+      "title": "Sorry, NJ-NY drivers and PATH riders: Tolls and fares are going up",
+      "sourceUrl": "https://gothamist.com/news/sorry-nj-ny-drivers-and-path-riders-tolls-and-fares-are-going-up",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "Surprise! Amazon's Super Sunday Sale Has Deals on Kate Spade, Nike and Shark",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/amazon-super-sunday-sale-last-minute-gifts/",
+      "title": "JoJo Siwa, Jason Momoa, Stassi Schroeder and More!",
+      "sourceUrl": "https://www.usmagazine.com/hot-pics/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Kyle Richards Said This Amazon Sweater Is a 'Cute Basic' That 'We All Need'",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/kyle-richards-ykr-creamy-sweater-amazon/",
+      "title": "Who Is Frankie Valli's Wife Jackie Jacobs? Everything to Know After His Death",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/who-is-frankie-vallis-wife-what-to-know-about-jackie-jacobs/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Timothee Chalamet Mocks Opera Controversy, Drops F-Bomb on 'SNL'",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/timothee-chalamet-mocks-ballet-drama-drops-f-bomb-on-snl/",
+      "title": "Pop the Bubbly! 11 Champagnes and Sparkling Wines for Every Holiday Celebration and Budget",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/holiday-champagnes-sparkling-wines-total-wine/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Celine Dion Shares Rare Family Photo With 3 Sons in Honor of Late Husband",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-moms/news/celine-dion-shares-rare-family-photo-with-3-sons/",
+      "title": "Frankie Valli's Family Guide: Meet His 6 Children and Their Mothers",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-moms/news/frankie-vallis-family-guide-meet-his-children-and-their-mothers/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Alyssa Milano Shares 'No Makeup, No Filter' Selfie for 54th Birthday",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-body/news/alyssa-milano-shares-no-makeup-no-filter-selfie/",
+      "title": "'Harry Potter' Actress Says She's 'Deeply Supportive' of the Trans Community",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/harry-potters-janet-mcteer-deeply-supportive-of-trans-people/",
       "sourceName": "usmagazine.com"
     }
   ]
