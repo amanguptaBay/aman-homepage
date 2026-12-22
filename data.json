@@ -1,133 +1,133 @@
 {
-  "dateLabel": "21 12 2026",
+  "dateLabel": "22 12 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
     "currency": "USD",
-    "price": 722.12,
-    "change": 18.32,
-    "changePercent": 2.603,
-    "fetchedAt": "2026-12-21T19:59:18.994146+00:00"
+    "price": 734.47,
+    "change": 22.01,
+    "changePercent": 3.0893,
+    "fetchedAt": "2026-12-22T17:46:06.006306+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-      "sourceUrl": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+      "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+      "sourceUrl": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
-      "sourceUrl": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "title": "Nvidia credit rating cut by S&P Global due to \u2018potential export-control violations\u2019 and \u2018executive oversight\u2019",
+      "sourceUrl": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
-      "sourceUrl": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+      "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+      "sourceUrl": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-      "sourceUrl": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "sourceUrl": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-      "sourceUrl": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+      "title": "Kevin Durant lawyer says Nike \u2018will have to answer\u2019 for terminating NBA star\u2019s lifetime contract",
+      "sourceUrl": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "tech",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "title": "Amazon is now knocking more than 80 percent off select streaming services",
+      "sourceUrl": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-      "sourceUrl": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "sourceUrl": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Coinbase customers\u2019 identity verification data was exposed in a data breach",
-      "sourceUrl": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+      "title": "Cheap stuff that doesn\u2019t suck, take 4",
+      "sourceUrl": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-      "sourceUrl": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+      "sourceUrl": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "The AirPods Max 2 are still down to their lowest price",
-      "sourceUrl": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+      "title": "Google admits AI search is making \u2018far fewer people\u2019 visit websites",
+      "sourceUrl": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
       "sourceName": "theverge.com"
     },
     {
       "category": "nyc",
-      "title": "Queens man kidnapped 4 boys and tried to hold them for ransom in Rockaway, NYPD says",
-      "sourceUrl": "https://gothamist.com/news/queens-man-kidnapped-4-boys-and-tried-to-hold-them-for-ransom-in-rockaway-nypd-says",
+      "title": "Feds pull funding for NY social adult day care program amid fraud probe",
+      "sourceUrl": "https://gothamist.com/news/feds-pull-funding-for-ny-social-adult-day-care-program-amid-fraud-probe",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Gov. Sherrill opts NJ into Trump scholarship program critics deride as 'vouchers'",
-      "sourceUrl": "https://gothamist.com/news/gov-sherrill-opts-nj-into-trump-scholarship-program-critics-deride-as-vouchers",
+      "title": "Vineland data center to pay NJ $2M for illegal generators, but will run them until April",
+      "sourceUrl": "https://gothamist.com/news/vineland-data-center-to-pay-nj-2m-for-illegal-generators-but-will-run-them-until-april",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "NYC can build 82K new homes with this one trick, Council says",
-      "sourceUrl": "https://gothamist.com/news/nyc-can-build-82k-new-homes-with-this-one-trick-council-says",
+      "title": "NYC and NJ travelers brace for another holiday of heavy rain and heavy traffic",
+      "sourceUrl": "https://gothamist.com/news/nyc-and-nj-travelers-brace-for-another-holiday-of-heavy-rain-and-heavy-traffic",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Early Addition: Guess what's in parents' travel mugs at their kids' soccer games?",
-      "sourceUrl": "https://gothamist.com/news/early-addition-guess-whats-in-parents-travel-mugs-at-their-kids-soccer-games",
+      "title": "Where New Yorkers can donate coats, toys and food to help neighbors this winter",
+      "sourceUrl": "https://gothamist.com/news/where-new-yorkers-can-donate-coats-toys-and-food-to-help-neighbors-this-winter",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Sorry, NJ-NY drivers and PATH riders: Tolls and fares are going up",
-      "sourceUrl": "https://gothamist.com/news/sorry-nj-ny-drivers-and-path-riders-tolls-and-fares-are-going-up",
+      "title": "A booth at NYC\u2019s holiday markets can cost tens of thousands of dollars. Is it worth it?",
+      "sourceUrl": "https://gothamist.com/news/a-booth-at-nycs-holiday-markets-can-cost-tens-of-thousands-of-dollars-is-it-worth-it",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "JoJo Siwa, Jason Momoa, Stassi Schroeder and More!",
+      "title": "Hayley Atwell, Mariah Carey, JoJo Siwa and More!",
       "sourceUrl": "https://www.usmagazine.com/hot-pics/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Who Is Frankie Valli's Wife Jackie Jacobs? Everything to Know After His Death",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/who-is-frankie-vallis-wife-what-to-know-about-jackie-jacobs/",
+      "title": "Shari Franke Reacts to Mom Ruby Franke Being Denied Parole From Prison",
+      "sourceUrl": "https://www.usmagazine.com/crime-news/news/shari-franke-reacts-to-mom-ruby-franke-being-denied-parole/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Pop the Bubbly! 11 Champagnes and Sparkling Wines for Every Holiday Celebration and Budget",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/holiday-champagnes-sparkling-wines-total-wine/",
+      "title": "Abby De La Rosa Pretends Not to Know Bre Tiesi Amid Feud Over Nick Cannon",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/abby-de-la-rosa-pretends-not-to-know-bre-tiesi-amid-nick-cannon-feud/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Frankie Valli's Family Guide: Meet His 6 Children and Their Mothers",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-moms/news/frankie-vallis-family-guide-meet-his-children-and-their-mothers/",
+      "title": "Bloated and Irregular? These 'Very Tasty' Fiber Gummies Can Help",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/daily-fiber-support-physicians-choice/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "'Harry Potter' Actress Says She's 'Deeply Supportive' of the Trans Community",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/harry-potters-janet-mcteer-deeply-supportive-of-trans-people/",
+      "title": "Psst! Spanx, Vera Bradley and More Are Secretly on Sale \u2014 From $5",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/tj-maxx-clearance-on-clearance-sale/",
       "sourceName": "usmagazine.com"
     }
   ]
