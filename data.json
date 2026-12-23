@@ -1,133 +1,133 @@
 {
-  "dateLabel": "22 12 2026",
+  "dateLabel": "23 12 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
     "currency": "USD",
-    "price": 734.47,
-    "change": 22.01,
-    "changePercent": 3.0893,
-    "fetchedAt": "2026-12-22T17:46:06.006306+00:00"
+    "price": 731.52,
+    "change": 9.03,
+    "changePercent": 1.2505,
+    "fetchedAt": "2026-12-23T17:39:50.692223+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
-      "sourceUrl": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
+      "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
+      "sourceUrl": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Nvidia credit rating cut by S&P Global due to \u2018potential export-control violations\u2019 and \u2018executive oversight\u2019",
-      "sourceUrl": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "title": "Republicans are losing faith in the economy under Trump, surveys show",
+      "sourceUrl": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-      "sourceUrl": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+      "title": "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
+      "sourceUrl": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Chip stocks fall after House passes bill tightening AI export controls",
-      "sourceUrl": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+      "sourceUrl": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Kevin Durant lawyer says Nike \u2018will have to answer\u2019 for terminating NBA star\u2019s lifetime contract",
-      "sourceUrl": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
+      "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
+      "sourceUrl": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "tech",
-      "title": "Amazon is now knocking more than 80 percent off select streaming services",
-      "sourceUrl": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+      "title": "Samsung\u2019s new stove will watch your pot so it doesn\u2019t boil over",
+      "sourceUrl": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-      "sourceUrl": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+      "title": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Cheap stuff that doesn\u2019t suck, take 4",
-      "sourceUrl": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+      "title": "2026, shipped",
+      "sourceUrl": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-      "sourceUrl": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+      "title": "Pikmin 4 is one of Nintendo\u2019s best Switch games, and it\u2019s $20 off today",
+      "sourceUrl": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Google admits AI search is making \u2018far fewer people\u2019 visit websites",
-      "sourceUrl": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "title": "Claude is refusing to do a ton of math now",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
       "sourceName": "theverge.com"
     },
     {
       "category": "nyc",
-      "title": "Feds pull funding for NY social adult day care program amid fraud probe",
-      "sourceUrl": "https://gothamist.com/news/feds-pull-funding-for-ny-social-adult-day-care-program-amid-fraud-probe",
+      "title": "Sherrill declares state of emergency as NJ, NY brace for Christmas Eve storm",
+      "sourceUrl": "https://gothamist.com/news/sherrill-declares-state-of-emergency-as-nj-ny-brace-for-christmas-eve-storm",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Vineland data center to pay NJ $2M for illegal generators, but will run them until April",
-      "sourceUrl": "https://gothamist.com/news/vineland-data-center-to-pay-nj-2m-for-illegal-generators-but-will-run-them-until-april",
+      "title": "It was a deadly year for Legionnaires'. Here's how NYC plans to prevent outbreaks in 2027.",
+      "sourceUrl": "https://gothamist.com/news/it-was-a-deadly-year-for-legionnaires-heres-how-nyc-plans-to-prevent-outbreaks-in-2027",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "NYC and NJ travelers brace for another holiday of heavy rain and heavy traffic",
-      "sourceUrl": "https://gothamist.com/news/nyc-and-nj-travelers-brace-for-another-holiday-of-heavy-rain-and-heavy-traffic",
+      "title": "Early Addition: Rep.-elect Constantino is challenging employers to give $1,000 Christmas bonuses",
+      "sourceUrl": "https://gothamist.com/news/early-addition-rep-elect-constantino-is-challenging-employers-to-give-1000-christmas-bonuses",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Where New Yorkers can donate coats, toys and food to help neighbors this winter",
-      "sourceUrl": "https://gothamist.com/news/where-new-yorkers-can-donate-coats-toys-and-food-to-help-neighbors-this-winter",
+      "title": "Inside the Fifth Place, NYC's invitation-only 'absurdist playground for adults'",
+      "sourceUrl": "https://gothamist.com/arts-entertainment/inside-the-fifth-place-nycs-invitation-only-absurdist-playground-for-adults",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "A booth at NYC\u2019s holiday markets can cost tens of thousands of dollars. Is it worth it?",
-      "sourceUrl": "https://gothamist.com/news/a-booth-at-nycs-holiday-markets-can-cost-tens-of-thousands-of-dollars-is-it-worth-it",
+      "title": "Man who went missing from Brooklyn club found dead in Newtown Creek, NYPD says",
+      "sourceUrl": "https://gothamist.com/news/body-found-in-newtown-creek-where-brooklyn-club-goer-went-missing",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "Hayley Atwell, Mariah Carey, JoJo Siwa and More!",
+      "title": "Rihanna, Karl-Anthony Towns, Livvy Dunne and More!",
       "sourceUrl": "https://www.usmagazine.com/hot-pics/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Shari Franke Reacts to Mom Ruby Franke Being Denied Parole From Prison",
-      "sourceUrl": "https://www.usmagazine.com/crime-news/news/shari-franke-reacts-to-mom-ruby-franke-being-denied-parole/",
+      "title": "Justin Timberlake Compares Quitting Alcohol to His 'Breakups'",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/justin-timberlake-compares-quitting-alcohol-to-breakups/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Abby De La Rosa Pretends Not to Know Bre Tiesi Amid Feud Over Nick Cannon",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/abby-de-la-rosa-pretends-not-to-know-bre-tiesi-amid-nick-cannon-feud/",
+      "title": "'Reign' Alum Addresses Joining Love Triangle With Adelaide Kane on 'Grey's'",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/sean-teale-on-joining-adelaide-kanes-greys-anatomy-after-reign/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Bloated and Irregular? These 'Very Tasty' Fiber Gummies Can Help",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/daily-fiber-support-physicians-choice/",
+      "title": "17 Tweed Cardigans and Jackets to Master Country Club-Chic Style",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/tweed-cardigans-jackets-country-club-style/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Psst! Spanx, Vera Bradley and More Are Secretly on Sale \u2014 From $5",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/tj-maxx-clearance-on-clearance-sale/",
+      "title": "Brandi Glanville Facing Christmas Eve Eviction Over Alleged Unpaid Bills",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/brandi-glanville-facing-eviction-over-alleged-unpaid-bills/",
       "sourceName": "usmagazine.com"
     }
   ]
