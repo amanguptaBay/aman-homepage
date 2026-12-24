@@ -1,133 +1,133 @@
 {
-  "dateLabel": "23 12 2026",
+  "dateLabel": "24 12 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
     "currency": "USD",
-    "price": 731.52,
-    "change": 9.03,
-    "changePercent": 1.2505,
-    "fetchedAt": "2026-12-23T17:39:50.692223+00:00"
+    "price": 735.76,
+    "change": 3.72,
+    "changePercent": 0.5082,
+    "fetchedAt": "2026-12-24T17:29:11.592286+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
-      "sourceUrl": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "title": "Business is booming in the year-round Christmas town",
+      "sourceUrl": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Republicans are losing faith in the economy under Trump, surveys show",
-      "sourceUrl": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+      "sourceUrl": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
-      "sourceUrl": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "sourceUrl": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+      "title": "From \u2018Home Alone\u2019 to \u2018The Santa Clause,\u2019 what Christmas movies reveal about an insurance gap",
+      "sourceUrl": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+      "sourceName": "cnbc.com"
+    },
+    {
+      "category": "business",
+      "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
       "sourceUrl": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
       "sourceName": "cnbc.com"
     },
     {
-      "category": "business",
-      "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
-      "sourceUrl": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-      "sourceName": "cnbc.com"
-    },
-    {
       "category": "tech",
-      "title": "Samsung\u2019s new stove will watch your pot so it doesn\u2019t boil over",
-      "sourceUrl": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+      "title": "Aqara\u2019s feature-rich smart thermostat is 25 percent off for today only",
+      "sourceUrl": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "title": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "2026, shipped",
-      "sourceUrl": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
+      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "sourceUrl": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Pikmin 4 is one of Nintendo\u2019s best Switch games, and it\u2019s $20 off today",
-      "sourceUrl": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "sourceUrl": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Claude is refusing to do a ton of math now",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "title": "The night sky is not your server farm",
+      "sourceUrl": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
       "sourceName": "theverge.com"
     },
     {
       "category": "nyc",
-      "title": "Sherrill declares state of emergency as NJ, NY brace for Christmas Eve storm",
-      "sourceUrl": "https://gothamist.com/news/sherrill-declares-state-of-emergency-as-nj-ny-brace-for-christmas-eve-storm",
+      "title": "Brooklyn man's subway assault death ruled another subway homicide amid train safety fears",
+      "sourceUrl": "https://gothamist.com/news/brooklyn-mans-subway-assault-death-ruled-another-subway-homicide-amid-train-safety-fears",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "It was a deadly year for Legionnaires'. Here's how NYC plans to prevent outbreaks in 2027.",
-      "sourceUrl": "https://gothamist.com/news/it-was-a-deadly-year-for-legionnaires-heres-how-nyc-plans-to-prevent-outbreaks-in-2027",
+      "title": "What Christmas Day is like for the people keeping Chinatown open for everyone else",
+      "sourceUrl": "https://gothamist.com/arts-entertainment/what-christmas-day-is-like-for-the-people-keeping-chinatown-open-for-everyone-else",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Early Addition: Rep.-elect Constantino is challenging employers to give $1,000 Christmas bonuses",
-      "sourceUrl": "https://gothamist.com/news/early-addition-rep-elect-constantino-is-challenging-employers-to-give-1000-christmas-bonuses",
+      "title": "The 8 big moments that defined Mamdani\u2019s first year in office",
+      "sourceUrl": "https://gothamist.com/news/the-8-big-moments-that-defined-mamdanis-first-year-in-office",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Inside the Fifth Place, NYC's invitation-only 'absurdist playground for adults'",
-      "sourceUrl": "https://gothamist.com/arts-entertainment/inside-the-fifth-place-nycs-invitation-only-absurdist-playground-for-adults",
+      "title": "Ecologists seek emergency protections for NYC\u2019s night herons",
+      "sourceUrl": "https://gothamist.com/news/ecologists-seek-emergency-protections-for-nycs-night-herons",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Man who went missing from Brooklyn club found dead in Newtown Creek, NYPD says",
-      "sourceUrl": "https://gothamist.com/news/body-found-in-newtown-creek-where-brooklyn-club-goer-went-missing",
+      "title": "Early Addition: The NYPL's white whale? Getting back its 1st edition of 'Moby-Dick'",
+      "sourceUrl": "https://gothamist.com/news/early-addition-the-nypls-white-whale-getting-back-its-1st-edition-of-moby-dick",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "Rihanna, Karl-Anthony Towns, Livvy Dunne and More!",
-      "sourceUrl": "https://www.usmagazine.com/hot-pics/",
+      "title": "\u2018Emily in Paris\u2019 Star Lily Collins Breaks Silence on Series Finale",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/emily-in-paris-lily-collins-breaks-silence-on-series-finale/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Justin Timberlake Compares Quitting Alcohol to His 'Breakups'",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/justin-timberlake-compares-quitting-alcohol-to-breakups/",
+      "title": "Bruce Willis Can No Longer Say Iconic 'Die Hard' Line, His Wife Reveals",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/bruce-willis-can-no-longer-say-iconic-die-hard-line-wife-says/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "'Reign' Alum Addresses Joining Love Triangle With Adelaide Kane on 'Grey's'",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/sean-teale-on-joining-adelaide-kanes-greys-anatomy-after-reign/",
+      "title": "Sprint! 21 Rich-Mom Cashmere Sweaters on Major Sale at Nordstrom",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/end-of-year-cashmere-sweater-deals-nordstrom/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "17 Tweed Cardigans and Jackets to Master Country Club-Chic Style",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/tweed-cardigans-jackets-country-club-style/",
+      "title": "Prince Harry Officially Makes U.K. His Country of Residence 4 Months After Move",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/prince-harry-officially-makes-u-k-his-country-of-residence/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Brandi Glanville Facing Christmas Eve Eviction Over Alleged Unpaid Bills",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/brandi-glanville-facing-eviction-over-alleged-unpaid-bills/",
+      "title": "Jennifer Lawrence's Busy Mom Uniform Includes These '90s-Chic Sunglasses",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/jennifer-lawrence-90s-inspired-sunglasses/",
       "sourceName": "usmagazine.com"
     }
   ]
