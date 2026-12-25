@@ -1,15 +1,33 @@
 {
-  "dateLabel": "24 12 2026",
+  "dateLabel": "25 12 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
     "currency": "USD",
-    "price": 735.76,
-    "change": 3.72,
-    "changePercent": 0.5082,
-    "fetchedAt": "2026-12-24T17:29:11.592286+00:00"
+    "price": 736.89,
+    "change": 4.85,
+    "changePercent": 0.6625,
+    "fetchedAt": "2026-12-25T17:26:17.011957+00:00"
   },
   "stories": [
+    {
+      "category": "business",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "sourceUrl": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "sourceName": "cnbc.com"
+    },
+    {
+      "category": "business",
+      "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
+      "sourceUrl": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "sourceName": "cnbc.com"
+    },
+    {
+      "category": "business",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "sourceUrl": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "sourceName": "cnbc.com"
+    },
     {
       "category": "business",
       "title": "Business is booming in the year-round Christmas town",
@@ -23,22 +41,28 @@
       "sourceName": "cnbc.com"
     },
     {
-      "category": "business",
-      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "sourceUrl": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-      "sourceName": "cnbc.com"
+      "category": "tech",
+      "title": "I tried Adam Mosseri\u2019s $300 Negroni and unfortunately it\u2019s very good",
+      "sourceUrl": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "sourceName": "theverge.com"
     },
     {
-      "category": "business",
-      "title": "From \u2018Home Alone\u2019 to \u2018The Santa Clause,\u2019 what Christmas movies reveal about an insurance gap",
-      "sourceUrl": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
-      "sourceName": "cnbc.com"
+      "category": "tech",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "sourceName": "theverge.com"
     },
     {
-      "category": "business",
-      "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-      "sourceUrl": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-      "sourceName": "cnbc.com"
+      "category": "tech",
+      "title": "Volkswagen is the canary in China\u2019s automotive coal mine",
+      "sourceUrl": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "sourceName": "theverge.com"
+    },
+    {
+      "category": "tech",
+      "title": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "sourceName": "theverge.com"
     },
     {
       "category": "tech",
@@ -47,87 +71,63 @@
       "sourceName": "theverge.com"
     },
     {
-      "category": "tech",
-      "title": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "sourceName": "theverge.com"
-    },
-    {
-      "category": "tech",
-      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-      "sourceUrl": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-      "sourceName": "theverge.com"
-    },
-    {
-      "category": "tech",
-      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "sourceUrl": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "sourceName": "theverge.com"
-    },
-    {
-      "category": "tech",
-      "title": "The night sky is not your server farm",
-      "sourceUrl": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "sourceName": "theverge.com"
-    },
-    {
       "category": "nyc",
-      "title": "Brooklyn man's subway assault death ruled another subway homicide amid train safety fears",
-      "sourceUrl": "https://gothamist.com/news/brooklyn-mans-subway-assault-death-ruled-another-subway-homicide-amid-train-safety-fears",
+      "title": "Man fatally struck by F train near 14th Street in Manhattan, NYPD says",
+      "sourceUrl": "https://gothamist.com/news/man-fatally-struck-by-f-train-near-14th-street-in-manhattan-nypd-says",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "What Christmas Day is like for the people keeping Chinatown open for everyone else",
-      "sourceUrl": "https://gothamist.com/arts-entertainment/what-christmas-day-is-like-for-the-people-keeping-chinatown-open-for-everyone-else",
+      "title": "A (slightly) white Christmas? A chilly Friday in NYC, with snowflakes possible nearby",
+      "sourceUrl": "https://gothamist.com/news/a-slightly-white-christmas-a-chilly-christmas-in-nyc-with-snowflakes-possible-nearby",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "The 8 big moments that defined Mamdani\u2019s first year in office",
-      "sourceUrl": "https://gothamist.com/news/the-8-big-moments-that-defined-mamdanis-first-year-in-office",
+      "title": "A hobbled Mamdani is forced to reckon with NYC's lack of accessibility",
+      "sourceUrl": "https://gothamist.com/news/a-hobbled-mamdani-is-forced-to-reckon-with-nycs-lack-of-accessibility",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Ecologists seek emergency protections for NYC\u2019s night herons",
-      "sourceUrl": "https://gothamist.com/news/ecologists-seek-emergency-protections-for-nycs-night-herons",
+      "title": "Massive, crumbling Jersey City train shed could become jewel of Liberty State Park",
+      "sourceUrl": "https://gothamist.com/news/massive-crumbling-jersey-city-train-shed-could-become-jewel-of-liberty-state-park",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Early Addition: The NYPL's white whale? Getting back its 1st edition of 'Moby-Dick'",
-      "sourceUrl": "https://gothamist.com/news/early-addition-the-nypls-white-whale-getting-back-its-1st-edition-of-moby-dick",
+      "title": "Early Christmas fire at Queens Con Edison substation sends smoke into night sky",
+      "sourceUrl": "https://gothamist.com/news/early-christmas-fire-at-con-edison-substation-sends-plumes-of-smoke-into-queens-sky",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "\u2018Emily in Paris\u2019 Star Lily Collins Breaks Silence on Series Finale",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/emily-in-paris-lily-collins-breaks-silence-on-series-finale/",
+      "title": "Get Kristen Bell\u2019s \u2018Nobody Wants This\u2019 Fair Isle Sweater Look",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/kristen-bell-fair-isle-sweater-look-for-less/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Bruce Willis Can No Longer Say Iconic 'Die Hard' Line, His Wife Reveals",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/bruce-willis-can-no-longer-say-iconic-die-hard-line-wife-says/",
+      "title": "Nick Cannon's Most Revealing Quotes About Paying Child Support as Dad of 12",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/nick-cannons-revelations-about-paying-child-support-as-dad-of-12/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Sprint! 21 Rich-Mom Cashmere Sweaters on Major Sale at Nordstrom",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/end-of-year-cashmere-sweater-deals-nordstrom/",
+      "title": "Chevy Chase's Family Shares Rare Health Update on Christmas Eve",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/chevy-chases-family-shares-health-update-on-christmas-eve/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Prince Harry Officially Makes U.K. His Country of Residence 4 Months After Move",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/prince-harry-officially-makes-u-k-his-country-of-residence/",
+      "title": "Meet the New 'Summer House' Season 11 Cast Members \u2014 And See Who's Single",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/meet-the-new-summer-house-cast-members-joining-season-11/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Jennifer Lawrence's Busy Mom Uniform Includes These '90s-Chic Sunglasses",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/jennifer-lawrence-90s-inspired-sunglasses/",
+      "title": "Jake Paul Addresses Boxing Future After Shocking Knockout Loss to Cedric Doumbe",
+      "sourceUrl": "https://www.usmagazine.com/sports/news/jake-paul-addresses-retirement-pledge-after-boxing-knockout/",
       "sourceName": "usmagazine.com"
     }
   ]
