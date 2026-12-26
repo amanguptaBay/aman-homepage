@@ -1,5 +1,5 @@
 {
-  "dateLabel": "25 12 2026",
+  "dateLabel": "26 12 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
@@ -7,13 +7,13 @@
     "price": 736.89,
     "change": 4.85,
     "changePercent": 0.6625,
-    "fetchedAt": "2026-12-25T17:26:17.011957+00:00"
+    "fetchedAt": "2026-12-26T16:42:33.469918+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-      "sourceUrl": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "title": "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
+      "sourceUrl": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
       "sourceName": "cnbc.com"
     },
     {
@@ -24,14 +24,8 @@
     },
     {
       "category": "business",
-      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "sourceUrl": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-      "sourceName": "cnbc.com"
-    },
-    {
-      "category": "business",
-      "title": "Business is booming in the year-round Christmas town",
-      "sourceUrl": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+      "title": "Buffett's children remain in control at Berkshire... for now",
+      "sourceUrl": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
       "sourceName": "cnbc.com"
     },
     {
@@ -39,6 +33,24 @@
       "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
       "sourceUrl": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
       "sourceName": "cnbc.com"
+    },
+    {
+      "category": "business",
+      "title": "Tech CEO\u2019s top interview tip: Be ready to explain how you caught AI mistakes",
+      "sourceUrl": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "sourceName": "cnbc.com"
+    },
+    {
+      "category": "tech",
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "sourceUrl": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "sourceName": "theverge.com"
+    },
+    {
+      "category": "tech",
+      "title": "Europe finally builds world-class EVs \u2014 but will Americans pay the price?",
+      "sourceUrl": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "sourceName": "theverge.com"
     },
     {
       "category": "tech",
@@ -59,16 +71,28 @@
       "sourceName": "theverge.com"
     },
     {
-      "category": "tech",
-      "title": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "sourceName": "theverge.com"
+      "category": "nyc",
+      "title": "Missing autistic boy, 5, found dead near Staten Island home on Christmas",
+      "sourceUrl": "https://gothamist.com/news/missing-autistic-boy-5-found-dead-near-staten-island-home-on-christmas",
+      "sourceName": "gothamist.com"
     },
     {
-      "category": "tech",
-      "title": "Aqara\u2019s feature-rich smart thermostat is 25 percent off for today only",
-      "sourceUrl": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "sourceName": "theverge.com"
+      "category": "nyc",
+      "title": "NY law aimed at closing 'regulatory void' in AI takes effect Jan. 1",
+      "sourceUrl": "https://gothamist.com/news/ny-law-aimed-at-closing-regulatory-void-in-ai-takes-effect-jan-1",
+      "sourceName": "gothamist.com"
+    },
+    {
+      "category": "nyc",
+      "title": "Sherrill fought rising NJ electricity prices in 2026. A larger fight is just beginning.",
+      "sourceUrl": "https://gothamist.com/news/sherrill-fought-rising-nj-electricity-prices-in-2026-a-larger-fight-is-just-beginning",
+      "sourceName": "gothamist.com"
+    },
+    {
+      "category": "nyc",
+      "title": "Brooklyn mom, dad, two brothers die in upstate NY crash before Christmas",
+      "sourceUrl": "https://gothamist.com/news/brooklyn-mom-dad-two-brothers-die-in-upstate-ny-crash-before-christmas",
+      "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
@@ -77,57 +101,33 @@
       "sourceName": "gothamist.com"
     },
     {
-      "category": "nyc",
-      "title": "A (slightly) white Christmas? A chilly Friday in NYC, with snowflakes possible nearby",
-      "sourceUrl": "https://gothamist.com/news/a-slightly-white-christmas-a-chilly-christmas-in-nyc-with-snowflakes-possible-nearby",
-      "sourceName": "gothamist.com"
-    },
-    {
-      "category": "nyc",
-      "title": "A hobbled Mamdani is forced to reckon with NYC's lack of accessibility",
-      "sourceUrl": "https://gothamist.com/news/a-hobbled-mamdani-is-forced-to-reckon-with-nycs-lack-of-accessibility",
-      "sourceName": "gothamist.com"
-    },
-    {
-      "category": "nyc",
-      "title": "Massive, crumbling Jersey City train shed could become jewel of Liberty State Park",
-      "sourceUrl": "https://gothamist.com/news/massive-crumbling-jersey-city-train-shed-could-become-jewel-of-liberty-state-park",
-      "sourceName": "gothamist.com"
-    },
-    {
-      "category": "nyc",
-      "title": "Early Christmas fire at Queens Con Edison substation sends smoke into night sky",
-      "sourceUrl": "https://gothamist.com/news/early-christmas-fire-at-con-edison-substation-sends-plumes-of-smoke-into-queens-sky",
-      "sourceName": "gothamist.com"
-    },
-    {
       "category": "celebrity",
-      "title": "Get Kristen Bell\u2019s \u2018Nobody Wants This\u2019 Fair Isle Sweater Look",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/kristen-bell-fair-isle-sweater-look-for-less/",
+      "title": "17 Expensive-Looking Ankle Boots That Go With Winter Dresses \u2013 All Under $50",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/expensive-looking-ankle-boots-under-50/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Nick Cannon's Most Revealing Quotes About Paying Child Support as Dad of 12",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/nick-cannons-revelations-about-paying-child-support-as-dad-of-12/",
+      "title": "RHOBH's Boz Praises 'Miracle' of Family's Christmas Celebration After Fall",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/rhobhs-boz-saint-john-marks-christmas-after-honeymoon-fall/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Chevy Chase's Family Shares Rare Health Update on Christmas Eve",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/chevy-chases-family-shares-health-update-on-christmas-eve/",
+      "title": "Keke Wyatt's Family Guide",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-moms/pictures/keke-wyatts-family-guide-meet-her-kids-their-fathers/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Meet the New 'Summer House' Season 11 Cast Members \u2014 And See Who's Single",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/meet-the-new-summer-house-cast-members-joining-season-11/",
+      "title": "Inside Mariah Carey, Simone Biles and More Stars' Christmas Celebrations",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/pictures/how-stars-celebrated-2026-christmas-mariah-carey-more/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Jake Paul Addresses Boxing Future After Shocking Knockout Loss to Cedric Doumbe",
-      "sourceUrl": "https://www.usmagazine.com/sports/news/jake-paul-addresses-retirement-pledge-after-boxing-knockout/",
+      "title": "Kate Middleton\u2019s Christmas Card Sweater Vest Is a Winter Must-Have",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/kate-middleton-sweater-vest-look-for-less/",
       "sourceName": "usmagazine.com"
     }
   ]
