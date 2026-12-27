@@ -1,5 +1,5 @@
 {
-  "dateLabel": "26 12 2026",
+  "dateLabel": "27 12 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
@@ -7,19 +7,31 @@
     "price": 736.89,
     "change": 4.85,
     "changePercent": 0.6625,
-    "fetchedAt": "2026-12-26T16:42:33.469918+00:00"
+    "fetchedAt": "2026-12-27T17:10:25.617736+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
-      "sourceUrl": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "sourceUrl": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
-      "sourceUrl": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+      "sourceUrl": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+      "sourceName": "cnbc.com"
+    },
+    {
+      "category": "business",
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "sourceUrl": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "sourceName": "cnbc.com"
+    },
+    {
+      "category": "business",
+      "title": "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
+      "sourceUrl": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
       "sourceName": "cnbc.com"
     },
     {
@@ -29,16 +41,16 @@
       "sourceName": "cnbc.com"
     },
     {
-      "category": "business",
-      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-      "sourceUrl": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-      "sourceName": "cnbc.com"
+      "category": "tech",
+      "title": "The latest Yoto Mini is my kid\u2019s favorite (and only) gadget",
+      "sourceUrl": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "sourceName": "theverge.com"
     },
     {
-      "category": "business",
-      "title": "Tech CEO\u2019s top interview tip: Be ready to explain how you caught AI mistakes",
-      "sourceUrl": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-      "sourceName": "cnbc.com"
+      "category": "tech",
+      "title": "How China\u2019s EVs became an existential threat to the US",
+      "sourceUrl": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "sourceName": "theverge.com"
     },
     {
       "category": "tech",
@@ -59,75 +71,63 @@
       "sourceName": "theverge.com"
     },
     {
-      "category": "tech",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "sourceName": "theverge.com"
-    },
-    {
-      "category": "tech",
-      "title": "Volkswagen is the canary in China\u2019s automotive coal mine",
-      "sourceUrl": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "sourceName": "theverge.com"
-    },
-    {
       "category": "nyc",
-      "title": "Missing autistic boy, 5, found dead near Staten Island home on Christmas",
-      "sourceUrl": "https://gothamist.com/news/missing-autistic-boy-5-found-dead-near-staten-island-home-on-christmas",
+      "title": "American Dream mall in NJ evacuated on Boxing Day after reported shooting",
+      "sourceUrl": "https://gothamist.com/news/boxing-day-shoppers-evacuated-from-american-dream-mall-in-nj-after-reports-of-shots-fired",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "NY law aimed at closing 'regulatory void' in AI takes effect Jan. 1",
-      "sourceUrl": "https://gothamist.com/news/ny-law-aimed-at-closing-regulatory-void-in-ai-takes-effect-jan-1",
+      "title": "It's too darn hot: What to do when your NYC apartment steam heat is out of control",
+      "sourceUrl": "https://gothamist.com/news/its-too-darn-hot-what-to-do-when-your-nyc-apartment-steam-heat-is-out-of-control",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Sherrill fought rising NJ electricity prices in 2026. A larger fight is just beginning.",
-      "sourceUrl": "https://gothamist.com/news/sherrill-fought-rising-nj-electricity-prices-in-2026-a-larger-fight-is-just-beginning",
+      "title": "No minimum wage increase set for NY workers for the first time in years",
+      "sourceUrl": "https://gothamist.com/news/no-minimum-wage-increase-set-for-ny-workers-for-the-first-time-in-years",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Brooklyn mom, dad, two brothers die in upstate NY crash before Christmas",
-      "sourceUrl": "https://gothamist.com/news/brooklyn-mom-dad-two-brothers-die-in-upstate-ny-crash-before-christmas",
+      "title": "More rain expected in NYC on Sunday and Monday",
+      "sourceUrl": "https://gothamist.com/news/more-rain-expected-in-nyc-on-sunday-and-monday",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Man fatally struck by F train near 14th Street in Manhattan, NYPD says",
-      "sourceUrl": "https://gothamist.com/news/man-fatally-struck-by-f-train-near-14th-street-in-manhattan-nypd-says",
+      "title": "Elusive Arctic seabird found in Brooklyn on Christmas Eve has died",
+      "sourceUrl": "https://gothamist.com/news/elusive-arctic-seabird-found-in-brooklyn-on-christmas-eve",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "17 Expensive-Looking Ankle Boots That Go With Winter Dresses \u2013 All Under $50",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/expensive-looking-ankle-boots-under-50/",
+      "title": "Say Yes to Chartreuse! 20 Pieces That Make the 2027 Trend Totally Wearable",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/chartreuse-brightest-fashion-trend-2027/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "RHOBH's Boz Praises 'Miracle' of Family's Christmas Celebration After Fall",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/rhobhs-boz-saint-john-marks-christmas-after-honeymoon-fall/",
+      "title": "Simone Biles Wears Oversized Fur to Husband Jonathan Owens' Colts Game",
+      "sourceUrl": "https://www.usmagazine.com/sports/news/simone-biles-wears-oversized-fur-to-jonathan-owens-game/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Keke Wyatt's Family Guide",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-moms/pictures/keke-wyatts-family-guide-meet-her-kids-their-fathers/",
+      "title": "'Abbott Elementary' Star Janelle James Reveals the 'Isolating' Part of Fame",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/abbott-elementarys-janelle-james-reveals-isolation-of-fame/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Inside Mariah Carey, Simone Biles and More Stars' Christmas Celebrations",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/pictures/how-stars-celebrated-2026-christmas-mariah-carey-more/",
+      "title": "TV and Film Mistakes Spotted on Social Media",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/pictures/tv-film-mistakes-captured-on-social-media/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Kate Middleton\u2019s Christmas Card Sweater Vest Is a Winter Must-Have",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/kate-middleton-sweater-vest-look-for-less/",
+      "title": "Why Alabama Barker Doesn't Plan to Share Christmas Haul After Controversy",
+      "sourceUrl": "https://www.usmagazine.com/stylish/news/why-alabama-barker-wont-share-2026-christmas-gift-haul/",
       "sourceName": "usmagazine.com"
     }
   ]
