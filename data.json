@@ -1,133 +1,133 @@
 {
-  "dateLabel": "27 12 2026",
+  "dateLabel": "28 12 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
     "currency": "USD",
-    "price": 736.89,
-    "change": 4.85,
-    "changePercent": 0.6625,
-    "fetchedAt": "2026-12-27T17:10:25.617736+00:00"
+    "price": 729.11,
+    "change": -1.11,
+    "changePercent": -0.152,
+    "fetchedAt": "2026-12-28T21:15:25.045360+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-      "sourceUrl": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
+      "sourceUrl": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-      "sourceUrl": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+      "title": "The housing market is still struggling, but prices keep rising. Here's why",
+      "sourceUrl": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-      "sourceUrl": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
+      "sourceUrl": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
-      "sourceUrl": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "sourceUrl": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "Buffett's children remain in control at Berkshire... for now",
-      "sourceUrl": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "sourceUrl": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "tech",
-      "title": "The latest Yoto Mini is my kid\u2019s favorite (and only) gadget",
-      "sourceUrl": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "sourceUrl": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "How China\u2019s EVs became an existential threat to the US",
-      "sourceUrl": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "title": "Springer Nature\u2019s websites have been offline for days after a cyberattack",
+      "sourceUrl": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "One company says Congress just gave it a green light for deep-sea mining",
-      "sourceUrl": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "title": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Europe finally builds world-class EVs \u2014 but will Americans pay the price?",
-      "sourceUrl": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "sourceUrl": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "I tried Adam Mosseri\u2019s $300 Negroni and unfortunately it\u2019s very good",
-      "sourceUrl": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "title": "I\u2019m ready to hand my inbox over to AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
       "sourceName": "theverge.com"
     },
     {
       "category": "nyc",
-      "title": "American Dream mall in NJ evacuated on Boxing Day after reported shooting",
-      "sourceUrl": "https://gothamist.com/news/boxing-day-shoppers-evacuated-from-american-dream-mall-in-nj-after-reports-of-shots-fired",
+      "title": "Gov. Hochul orders heightened security across NY after attack on Cuba",
+      "sourceUrl": "https://gothamist.com/news/gov-hochul-orders-heightened-security-across-ny-after-attack-on-cuba",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "It's too darn hot: What to do when your NYC apartment steam heat is out of control",
-      "sourceUrl": "https://gothamist.com/news/its-too-darn-hot-what-to-do-when-your-nyc-apartment-steam-heat-is-out-of-control",
+      "title": "NJ rivers flooding, tens of thousands without power in Monday nor'easter",
+      "sourceUrl": "https://gothamist.com/news/nj-rivers-flooding-tens-of-thousands-without-power-in-monday-noreaster",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "No minimum wage increase set for NY workers for the first time in years",
-      "sourceUrl": "https://gothamist.com/news/no-minimum-wage-increase-set-for-ny-workers-for-the-first-time-in-years",
+      "title": "Newark passes yearly budget a week before year's end, but with no city tax hikes",
+      "sourceUrl": "https://gothamist.com/news/newark-passes-yearly-budget-a-week-before-years-end-but-with-no-city-tax-hikes",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "More rain expected in NYC on Sunday and Monday",
-      "sourceUrl": "https://gothamist.com/news/more-rain-expected-in-nyc-on-sunday-and-monday",
+      "title": "NY's new social media rules for teens take effect Jan. 25. Here's what to know.",
+      "sourceUrl": "https://gothamist.com/news/nys-new-social-media-rules-for-teens-take-effect-jan-25-heres-what-to-know",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Elusive Arctic seabird found in Brooklyn on Christmas Eve has died",
-      "sourceUrl": "https://gothamist.com/news/elusive-arctic-seabird-found-in-brooklyn-on-christmas-eve",
+      "title": "Early Addition: Someday, you might want to 'return to Earth'",
+      "sourceUrl": "https://gothamist.com/news/early-addition-someday-you-might-want-to-return-to-earth",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "Say Yes to Chartreuse! 20 Pieces That Make the 2027 Trend Totally Wearable",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/chartreuse-brightest-fashion-trend-2027/",
+      "title": "49ers\u2019 Nick Bosa Reacts to Travis Kelce Middle Finger, Loss to Chiefs",
+      "sourceUrl": "https://www.usmagazine.com/sports/news/nick-bosa-reacts-to-travis-kelce-middle-finger-chiefs-loss/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Simone Biles Wears Oversized Fur to Husband Jonathan Owens' Colts Game",
-      "sourceUrl": "https://www.usmagazine.com/sports/news/simone-biles-wears-oversized-fur-to-jonathan-owens-game/",
+      "title": "'Bridgerton' Author Defends Michael's Absence After Gender-Swap Backlash",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/bridgerton-author-defends-michaels-absence-after-gender-swap/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "'Abbott Elementary' Star Janelle James Reveals the 'Isolating' Part of Fame",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/abbott-elementarys-janelle-james-reveals-isolation-of-fame/",
+      "title": "'Making the Band' Star Denosh Bennett Dead at 50 After Cancer Battle",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/making-the-bands-denosh-bennett-dead-at-50-after-cancer/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "TV and Film Mistakes Spotted on Social Media",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/pictures/tv-film-mistakes-captured-on-social-media/",
+      "title": "Stars \u2014 They're Just Like Us!",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/pictures/stars-theyre-just-like-us-20131610/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Why Alabama Barker Doesn't Plan to Share Christmas Haul After Controversy",
-      "sourceUrl": "https://www.usmagazine.com/stylish/news/why-alabama-barker-wont-share-2026-christmas-gift-haul/",
+      "title": "Savannah Guthrie's Brother-in-Law Details the Night Nancy Went Missing",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/savannah-guthries-brother-in-law-recalls-nancys-last-night/",
       "sourceName": "usmagazine.com"
     }
   ]
