@@ -1,133 +1,133 @@
 {
-  "dateLabel": "28 12 2026",
+  "dateLabel": "29 12 2026",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
     "currency": "USD",
-    "price": 729.11,
-    "change": -1.11,
-    "changePercent": -0.152,
-    "fetchedAt": "2026-12-28T21:15:25.045360+00:00"
+    "price": 723.28,
+    "change": -13.61,
+    "changePercent": -1.847,
+    "fetchedAt": "2026-12-29T18:24:41.780369+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
-      "sourceUrl": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "sourceUrl": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "The housing market is still struggling, but prices keep rising. Here's why",
-      "sourceUrl": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "sourceUrl": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
-      "sourceUrl": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+      "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+      "sourceUrl": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "sourceUrl": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "title": "Amazon shares are doing something unusual",
+      "sourceUrl": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "business",
-      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-      "sourceUrl": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
+      "sourceUrl": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
       "sourceName": "cnbc.com"
     },
     {
       "category": "tech",
-      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-      "sourceUrl": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "sourceUrl": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Springer Nature\u2019s websites have been offline for days after a cyberattack",
-      "sourceUrl": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "title": "Wooting\u2019s 100HE is its next full-size keyboard, coming in 2027",
+      "sourceUrl": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "sourceUrl": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-      "sourceUrl": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "title": "A new app tries to redefine your relationship with phone calls",
+      "sourceUrl": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "I\u2019m ready to hand my inbox over to AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "sourceUrl": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
       "sourceName": "theverge.com"
     },
     {
       "category": "nyc",
-      "title": "Gov. Hochul orders heightened security across NY after attack on Cuba",
-      "sourceUrl": "https://gothamist.com/news/gov-hochul-orders-heightened-security-across-ny-after-attack-on-cuba",
+      "title": "NYC experiencing a surge in listeria-related illnesses and deaths, health department says",
+      "sourceUrl": "https://gothamist.com/news/nyc-sees-surge-in-listeriosis-illnesses-and-deaths",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "NJ rivers flooding, tens of thousands without power in Monday nor'easter",
-      "sourceUrl": "https://gothamist.com/news/nj-rivers-flooding-tens-of-thousands-without-power-in-monday-noreaster",
+      "title": "A viral video, a 'staged' perp walk and other key moments in the Mangione case",
+      "sourceUrl": "https://gothamist.com/news/a-viral-video-a-staged-perp-walk-and-other-key-moments-in-the-mangione-case",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Newark passes yearly budget a week before year's end, but with no city tax hikes",
-      "sourceUrl": "https://gothamist.com/news/newark-passes-yearly-budget-a-week-before-years-end-but-with-no-city-tax-hikes",
+      "title": "Early Addition: What New Yorkers are leaving behind in 2026",
+      "sourceUrl": "https://gothamist.com/news/early-addition-what-new-yorkers-are-leaving-behind-in-2026",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "NY's new social media rules for teens take effect Jan. 25. Here's what to know.",
-      "sourceUrl": "https://gothamist.com/news/nys-new-social-media-rules-for-teens-take-effect-jan-25-heres-what-to-know",
+      "title": "Greenpoint's iconic water tower faces demolition to make way for condos",
+      "sourceUrl": "https://gothamist.com/news/greenpoints-iconic-water-tower-faces-demolition-to-make-way-for-condos",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Early Addition: Someday, you might want to 'return to Earth'",
-      "sourceUrl": "https://gothamist.com/news/early-addition-someday-you-might-want-to-return-to-earth",
+      "title": "NYC may get its first snow of the season Tuesday",
+      "sourceUrl": "https://gothamist.com/news/nyc-may-get-its-first-snowfall-of-the-season-tuesday",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "49ers\u2019 Nick Bosa Reacts to Travis Kelce Middle Finger, Loss to Chiefs",
-      "sourceUrl": "https://www.usmagazine.com/sports/news/nick-bosa-reacts-to-travis-kelce-middle-finger-chiefs-loss/",
+      "title": "Kevin Hart, Jake Paul, Kelly Bensimon and More!",
+      "sourceUrl": "https://www.usmagazine.com/hot-pics/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "'Bridgerton' Author Defends Michael's Absence After Gender-Swap Backlash",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/bridgerton-author-defends-michaels-absence-after-gender-swap/",
+      "title": "'King of Queens' Writer Claims She 'Did Not Get Along' With Kevin James",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/king-of-queens-writer-did-not-get-along-with-kevin-james/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "'Making the Band' Star Denosh Bennett Dead at 50 After Cancer Battle",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/making-the-bands-denosh-bennett-dead-at-50-after-cancer/",
+      "title": "What Have Nick Cannon and Brittany Bell Shared About Their Relationship?",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/what-nick-cannon-brittany-bell-shared-about-their-romance/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Stars \u2014 They're Just Like Us!",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/pictures/stars-theyre-just-like-us-20131610/",
+      "title": "'Penny Lane Coats' Are Trending \u2014 Embrace the Whimsical Winter Look",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/trending-penny-lane-coat-styles/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Savannah Guthrie's Brother-in-Law Details the Night Nancy Went Missing",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/savannah-guthries-brother-in-law-recalls-nancys-last-night/",
+      "title": "Holly Robinson Peete Reveals Why She Won't Go on 'Dancing With the Stars'",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/why-holly-robinson-peete-said-no-to-dancing-with-the-stars/",
       "sourceName": "usmagazine.com"
     }
   ]
