@@ -1,19 +1,37 @@
 {
-  "dateLabel": "31 12 2026",
+  "dateLabel": "01 01 2027",
   "quote": {
     "symbol": "META",
     "companyName": "Meta Platforms Inc",
     "currency": "USD",
-    "price": 694.54,
-    "change": -27.53,
-    "changePercent": -3.8126,
-    "fetchedAt": "2026-12-31T18:18:51.707073+00:00"
+    "price": 703.13,
+    "change": -18.94,
+    "changePercent": -2.623,
+    "fetchedAt": "2027-01-01T18:38:45.395736+00:00"
   },
   "stories": [
     {
       "category": "business",
-      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-      "sourceUrl": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "sourceUrl": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "sourceName": "cnbc.com"
+    },
+    {
+      "category": "business",
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "sourceUrl": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "sourceName": "cnbc.com"
+    },
+    {
+      "category": "business",
+      "title": "The strongest El Ni\u00f1o in decades is set to push up shipping and food prices in 2027",
+      "sourceUrl": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+      "sourceName": "cnbc.com"
+    },
+    {
+      "category": "business",
+      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "sourceUrl": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
       "sourceName": "cnbc.com"
     },
     {
@@ -23,111 +41,93 @@
       "sourceName": "cnbc.com"
     },
     {
-      "category": "business",
-      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "sourceUrl": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "sourceName": "cnbc.com"
-    },
-    {
-      "category": "business",
-      "title": "Energy investing outlook for 2027: Four themes to watch",
-      "sourceUrl": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-      "sourceName": "cnbc.com"
-    },
-    {
-      "category": "business",
-      "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-      "sourceUrl": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
-      "sourceName": "cnbc.com"
-    },
-    {
       "category": "tech",
-      "title": "2026: a year in art on The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "sourceUrl": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "2026\u2019s biggest power play",
-      "sourceUrl": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "title": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
-      "sourceUrl": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+      "title": "Bela Lugosi\u2019s Dracula and Boris Karloff\u2019s Frankenstein are now in the public domain",
+      "sourceUrl": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "The EPA won\u2019t pull the plug on its online archive just yet",
-      "sourceUrl": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "title": "Meet the new tech laws of 2027",
+      "sourceUrl": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
       "sourceName": "theverge.com"
     },
     {
       "category": "tech",
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "sourceUrl": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "title": "What to expect at CES 2027",
+      "sourceUrl": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
       "sourceName": "theverge.com"
     },
     {
       "category": "nyc",
-      "title": "Potluck protest set for Harlem stoop where white woman confronted 'The Wire' actors",
-      "sourceUrl": "https://gothamist.com/news/potluck-protest-set-for-harlem-stoop-where-white-woman-confronted-the-wire-actors",
+      "title": "Police are investigating a truck explosion in the East Village",
+      "sourceUrl": "https://gothamist.com/news/police-are-investigating-a-truck-explosion-in-east-village",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Ferry between Manhattan, Port Libert\u00e9 ends with New Year, as Jersey City subsidies dry up",
-      "sourceUrl": "https://gothamist.com/news/ferry-between-manhattan-port-libert%C3%A9-ends-with-new-year-as-jersey-city-subsidies-dry-up",
+      "title": "Andy Cohen and Bill de Blasio hug it out in Times Square 5 years after TV rant",
+      "sourceUrl": "https://gothamist.com/news/andy-cohen-and-bill-de-blasio-hug-it-out-in-times-square-5-years-after-tv-rant",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Taxes, more housing and AI: The issues topping Albany\u2019s agenda in 2027",
-      "sourceUrl": "https://gothamist.com/news/taxes-more-housing-and-ai-the-issues-topping-albanys-agenda-in-2027",
+      "title": "Tolls for drivers, fares for MTA and PATH riders going up in 2027",
+      "sourceUrl": "https://gothamist.com/news/tolls-for-drivers-fares-for-mta-and-path-riders-going-up-in-2027",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "Early Addition: 2026 had some wonderful moments",
-      "sourceUrl": "https://gothamist.com/news/early-addition-2026-had-some-wonderful-moments",
+      "title": "NY plans to open striped bass to commercial fishing as alarm grows over fish\u2019s future",
+      "sourceUrl": "https://gothamist.com/news/ny-plans-to-open-striped-bass-to-commercial-fishing-as-alarm-grows-over-fishs-future",
       "sourceName": "gothamist.com"
     },
     {
       "category": "nyc",
-      "title": "NJ Turnpike, Garden State Parkway tolls go up Friday for the New Year",
-      "sourceUrl": "https://gothamist.com/news/nj-turnpike-garden-state-parkway-tolls-go-up-friday",
+      "title": "Rockaway surf report: El Ni\u00f1o may give NYC rippers sick winter waves",
+      "sourceUrl": "https://gothamist.com/news/rockaway-surf-report-el-ni%C3%B1o-may-give-nyc-rippers-sick-winter-waves",
       "sourceName": "gothamist.com"
     },
     {
       "category": "celebrity",
-      "title": "What Are the Biggest 'Bridgerton' Changes? Gender Swap to Cast Shakeups",
-      "sourceUrl": "https://www.usmagazine.com/entertainment/news/bridgerton-season-5-changes-gender-swap-cast-shakeups/",
+      "title": "What Are the Biggest 'High Potential' Changes? Cast Exit to Showrunner Swap",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/high-potential-season-3-changes-cast-exit-showrunner-swap/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Sorry, Ballet Flats \u2014 Club Slippers Are the Cozy-Chic Shoe Taking Over",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/club-slippers-cozy-chic-shoe-trend/",
+      "title": "Katie Holmes\u2019 Striped Top Is the Chic Style Staple French Women Swear By",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/katie-holmes-french-striped-top-look-for-less/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Chrissy Teigen Uses the Same \u2018Holy Grail\u2019 Mascara Thousands of Shoppers Love",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/chrissy-teigen-benefit-badgal-bang-mascara-amazon/",
+      "title": "Don't Wait! Hilton's Advance Purchase Rates Make Planning Spring Travel Ahead Pay Off",
+      "sourceUrl": "https://www.usmagazine.com/shopping/news/hilton-advance-purchase-rates-spring-travel-getaways/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Woody Allen Reacts to Claims He 'Married His Daughter': 'A Brainless Smear'",
-      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/woody-allen-reacts-to-claimshe-married-his-daughter/",
+      "title": "Nick Cannon\u2019s Partners Alyssa Scott and Bre Tiesi Take Swipes at Each Other",
+      "sourceUrl": "https://www.usmagazine.com/celebrity-news/news/nick-cannons-partners-alyssa-scott-and-bre-tiesi-face-off/",
       "sourceName": "usmagazine.com"
     },
     {
       "category": "celebrity",
-      "title": "Psst! Ugg, Free People, and More Comfy Clogs Are Still on Sale at Nordstrom",
-      "sourceUrl": "https://www.usmagazine.com/shopping/news/comfortable-cool-girl-clog-deals-nordstrom/",
+      "title": "Taylor Swift Surprises 'New Year's Rockin' Eve' Crowd With Video Appearance",
+      "sourceUrl": "https://www.usmagazine.com/entertainment/news/taylor-swift-shares-surprise-rockin-new-years-eve-message/",
       "sourceName": "usmagazine.com"
     }
   ]
